@@ -1,0 +1,79 @@
+{
+  "frames": 4101,
+  "fps": 30,
+  "seconds": 136.7,
+  "width": 1920,
+  "height": 1080,
+  "source": "1C680311E92531762DA691B8970A24E596DCF2CBC5CF2CBF352A899F281D24EC",
+  "name": "T1经捷运到S1登机.mp4",
+  "sha256": "93A92FE908FB1169D726108AF6D0FF924796D64DF15AA5791B9F0ECA56E4B23A",
+  "bytes": 265279872,
+  "chapters": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "label": "T1 · 从 7 号门进入出发大厅"
+    },
+    {
+      "frame": 450,
+      "seconds": 15.0,
+      "label": "国内捷运 · 下行扶梯"
+    },
+    {
+      "frame": 843,
+      "seconds": 28.1,
+      "label": "B1 · T1 西线站厅"
+    },
+    {
+      "frame": 930,
+      "seconds": 31.0,
+      "label": "上车 · 开往 S1 卫星厅"
+    },
+    {
+      "frame": 1540,
+      "seconds": 51.333,
+      "label": "抵达 S1 · 出站"
+    },
+    {
+      "frame": 1610,
+      "seconds": 53.667,
+      "label": "上行扶梯 · 前往 H 区"
+    },
+    {
+      "frame": 1935,
+      "seconds": 64.5,
+      "label": "S1 二层 · 走向 H105"
+    },
+    {
+      "frame": 2672,
+      "seconds": 89.067,
+      "label": "H105 登机口 · 检票"
+    },
+    {
+      "frame": 2900,
+      "seconds": 96.667,
+      "label": "玻璃连廊 · 跟随旅客前行"
+    },
+    {
+      "frame": 3460,
+      "seconds": 115.333,
+      "label": "登机廊桥 · 走向 C919"
+    },
+    {
+      "frame": 3664,
+      "seconds": 122.133,
+      "label": "进入前舱 · 乘务员迎宾"
+    },
+    {
+      "frame": 3788,
+      "seconds": 126.267,
+      "label": "客舱 · 沿过道寻找第 6 排"
+    },
+    {
+      "frame": 4000,
+      "seconds": 133.333,
+      "label": "6A · 左侧舷窗"
+    }
+  ],
+  "stream_sha256": "ad447677edf15f633d7f67fce97206e19df2c4b34ad9057ff447d1df9bb7f55f"
+}

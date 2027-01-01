@@ -1,0 +1,24 @@
+{
+  "edition": "WalkMetro",
+  "source": "PVG_WalkMetro_Source.zip",
+  "sha256": "803b49fbe41ab2f8018072adc37713f78b83c3bb4075578d90f4c1b15afb339e",
+  "files": {
+    "S_bell.wav": "65040e53ad5cb0e63197ec908edd1960756d21cf46f0db13989ec2dc3bcda720",
+    "S_crowd.wav": "7557a4995733ba55b4d74921251b499f4e64b3b49dd4b6bb548d65bce47f7703",
+    "S_pa_bags.wav": "8c68bc1a22ab1f68c4383c428169398e6891cb14813d54b774b87eee4bd8ffcf",
+    "S_pa_gate.wav": "70ad556dc9d7fe5da99d73a15ec5d20f860457b220c09ca819a187979de1a7fd",
+    "S_pa_hall.wav": "858bbcd5a4b66bd075b28a77bb016aca90ea08b0c7a034ac136095323bf75a40",
+    "S_pa_path.wav": "b301a6571c5fddb449c1ac9aefefdf0a8ba1f365a5146d2b4ac64dcaf27496cc",
+    "S_pa_rail.wav": "48f574bc49b76134bef1146c2a490ff8f2f803b35fc98bdaf8692f9a44614e77",
+    "S_pa_welcome.wav": "d2ad8be8c58efe14bf6fd73d87ab9a000bea88fc469f1054ca42b4336ff975e0",
+    "S_rollers.wav": "9bdd761d431a37c1da0a828f097ad55f1c7a49e6423b76750bb79b53feca079a",
+    "S_step_rubber.wav": "82f9ef3cad8c72a4ce07d8868f3920a259b3e4609e755f3d5da2472504acb34c",
+    "S_step_rubber2.wav": "c1833c909eb73bcac14cc30ddb2d14d936d280a4371d2d78943a77676e431cc0",
+    "S_step_rubber3.wav": "250079d111228817a5b0a4f5fec3150b8e313b1cff0527f1ad23a9a38a11b194",
+    "S_step_stone.wav": "9721d5d4b7ed9c0a77b571ebf3007687747df5ecdc1589b7486b3e30d9e5a813",
+    "S_step_stone2.wav": "cf6f042138c7143819785e63dcf1b4f4c792302b816af5258ec6701a53f135a6",
+    "S_step_stone3.wav": "9e193bf9ab89ca68b113a42831e0016ed66fc65efb12164fe15d9bdff4319d64",
+    "S_train.wav": "c0ef061c76ef02385637eb6c523b9b5c8f00c076c83856cde02aaee2132cc96e",
+    "S_ventilation.wav": "52e30edf5c03e6d12c5a84bbd9dd82d86f1686543f356b91d457f4eac5fb4d6d"
+  }
+}

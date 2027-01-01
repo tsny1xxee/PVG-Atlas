@@ -1,0 +1,14 @@
+{
+ "FileVersion":3, "EngineAssociation":"5.9", "Category":"Architecture",
+ "Description":"Shanghai Pudong International Airport • metric exterior reconstruction",
+ "Modules":[
+  {"Name":"PVGAtlas","Type":"Runtime","LoadingPhase":"Default"},
+  {"Name":"PVGBuilder","Type":"Editor","LoadingPhase":"Default"}
+ ],
+ "Plugins":[
+  {"Name":"PythonScriptPlugin","Enabled":true,"TargetAllowList":["Editor"]},
+  {"Name":"EditorScriptingUtilities","Enabled":true,"TargetAllowList":["Editor"]},
+  {"Name":"ModelingToolsEditorMode","Enabled":true,"TargetAllowList":["Editor"]},
+  {"Name":"OpenXR","Enabled":false}, {"Name":"SteamVR","Enabled":false}
+ ]
+}

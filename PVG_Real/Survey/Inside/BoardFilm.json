@@ -1,0 +1,54 @@
+{
+  "frames": 1567,
+  "fps": 30,
+  "seconds": 52.233,
+  "width": 1920,
+  "height": 1080,
+  "source": "1C680311E92531762DA691B8970A24E596DCF2CBC5CF2CBF352A899F281D24EC",
+  "name": "从登机口到靠窗座位.mp4",
+  "sha256": "5C49DCFBE5F28F374925C91EAEC11644AEF1A4CFB0821CF0259E38ECBB72144D",
+  "bytes": 64762043,
+  "chapters": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "label": "T1 · 10 号登机口检票"
+    },
+    {
+      "frame": 270,
+      "seconds": 9.0,
+      "label": "连廊 · 跟随旅客下行"
+    },
+    {
+      "frame": 460,
+      "seconds": 15.333,
+      "label": "玻璃廊桥 · 走向 A350"
+    },
+    {
+      "frame": 734,
+      "seconds": 24.467,
+      "label": "进入前舱 · 乘务员迎宾"
+    },
+    {
+      "frame": 858,
+      "seconds": 28.6,
+      "label": "客舱 · 沿过道寻找第 6 排"
+    },
+    {
+      "frame": 1090,
+      "seconds": 36.333,
+      "label": "6A · 左侧舷窗"
+    },
+    {
+      "frame": 1170,
+      "seconds": 39.0,
+      "label": "选座 · 从 6A 换到 6K"
+    },
+    {
+      "frame": 1470,
+      "seconds": 49.0,
+      "label": "6K · 右侧机坪"
+    }
+  ],
+  "stream_sha256": "2598bf06c691416a2535dae44c21a2fd367f1174bcf737554af9d714c734bb55"
+}

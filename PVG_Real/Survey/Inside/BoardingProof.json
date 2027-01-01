@@ -1,0 +1,825 @@
+{
+  "paths": 143,
+  "stands": 103,
+  "types": 7,
+  "length_m": 11604.499042926916,
+  "direct_segment_detours": [
+    [
+      "18",
+      [
+        [
+          -311.555,
+          1248.8075
+        ],
+        [
+          -316.893,
+          1250.4795
+        ]
+      ]
+    ],
+    [
+      "H115",
+      [
+        [
+          -312.8073,
+          -144.756
+        ],
+        [
+          -318.1453,
+          -143.03
+        ]
+      ]
+    ],
+    [
+      "H133",
+      [
+        [
+          -295.8499,
+          -775.1305
+        ],
+        [
+          -290.5119,
+          -776.8025
+        ]
+      ]
+    ],
+    [
+      "H134",
+      [
+        [
+          -294.792,
+          -678.8758
+        ],
+        [
+          -290.1126,
+          -681.9405
+        ]
+      ]
+    ],
+    [
+      "H140",
+      [
+        [
+          54.295,
+          -437.6176
+        ],
+        [
+          57.1167,
+          -432.2796
+        ]
+      ]
+    ],
+    [
+      "G134",
+      [
+        [
+          -294.792,
+          -678.8758
+        ],
+        [
+          -290.1126,
+          -681.9405
+        ]
+      ]
+    ],
+    [
+      "G140",
+      [
+        [
+          56.545,
+          -437.546
+        ],
+        [
+          57.1167,
+          -432.2796
+        ]
+      ]
+    ],
+    [
+      "H173",
+      [
+        [
+          591.3948,
+          -338.9726
+        ],
+        [
+          595.0487,
+          -344.0262
+        ]
+      ]
+    ],
+    [
+      "H189",
+      [
+        [
+          570.243,
+          -254.638
+        ],
+        [
+          565.3115,
+          -250.5552
+        ]
+      ]
+    ],
+    [
+      "G189",
+      [
+        [
+          570.243,
+          -253.7216
+        ],
+        [
+          565.3115,
+          -250.5552
+        ]
+      ]
+    ]
+  ],
+  "folds": [],
+  "highest_riser": 0.1661363636363637,
+  "max_grade": 0.18020200238183687,
+  "inventory": {
+    "aircraft": 103,
+    "seats": 26361,
+    "guests": 2207
+  },
+  "by_type": {
+    "C919": {
+      "name": "COMAC C919",
+      "rows": 27,
+      "seats": 158,
+      "aisles": 1
+    },
+    "B738": {
+      "name": "Boeing 737-800",
+      "rows": 29,
+      "seats": 170,
+      "aisles": 1
+    },
+    "A359": {
+      "name": "Airbus A350-900",
+      "rows": 47,
+      "seats": 411,
+      "aisles": 2
+    },
+    "B789": {
+      "name": "Boeing 787-9",
+      "rows": 42,
+      "seats": 366,
+      "aisles": 2
+    },
+    "A20N": {
+      "name": "Airbus A320neo",
+      "rows": 28,
+      "seats": 164,
+      "aisles": 1
+    },
+    "A333": {
+      "name": "Airbus A330-300",
+      "rows": 46,
+      "seats": 360,
+      "aisles": 2
+    },
+    "A21N": {
+      "name": "Airbus A321neo",
+      "rows": 31,
+      "seats": 182,
+      "aisles": 1
+    }
+  },
+  "readers": 142,
+  "routes_by_terminal": {
+    "T1": 20,
+    "T2": 46,
+    "S1": 40,
+    "S2": 37
+  },
+  "access": {
+    "total": {
+      "available": 21653,
+      "obstructed": 2295,
+      "seated": 2207,
+      "reserved": 206
+    },
+    "cabins": {
+      "01": {
+        "available": 128,
+        "obstructed": 18,
+        "seated": 10,
+        "reserved": 2
+      },
+      "03": {
+        "available": 148,
+        "obstructed": 13,
+        "seated": 7,
+        "reserved": 2
+      },
+      "04": {
+        "available": 137,
+        "obstructed": 13,
+        "seated": 6,
+        "reserved": 2
+      },
+      "06": {
+        "available": 323,
+        "obstructed": 41,
+        "seated": 45,
+        "reserved": 2
+      },
+      "07": {
+        "available": 299,
+        "obstructed": 33,
+        "seated": 32,
+        "reserved": 2
+      },
+      "08": {
+        "available": 131,
+        "obstructed": 17,
+        "seated": 8,
+        "reserved": 2
+      },
+      "10": {
+        "available": 354,
+        "obstructed": 28,
+        "seated": 27,
+        "reserved": 2
+      },
+      "101": {
+        "available": 127,
+        "obstructed": 19,
+        "seated": 10,
+        "reserved": 2
+      },
+      "105": {
+        "available": 123,
+        "obstructed": 21,
+        "seated": 12,
+        "reserved": 2
+      },
+      "107": {
+        "available": 123,
+        "obstructed": 20,
+        "seated": 13,
+        "reserved": 2
+      },
+      "108": {
+        "available": 121,
+        "obstructed": 22,
+        "seated": 13,
+        "reserved": 2
+      },
+      "11": {
+        "available": 134,
+        "obstructed": 15,
+        "seated": 7,
+        "reserved": 2
+      },
+      "111": {
+        "available": 133,
+        "obstructed": 15,
+        "seated": 8,
+        "reserved": 2
+      },
+      "112": {
+        "available": 127,
+        "obstructed": 17,
+        "seated": 12,
+        "reserved": 2
+      },
+      "113": {
+        "available": 335,
+        "obstructed": 32,
+        "seated": 42,
+        "reserved": 2
+      },
+      "114": {
+        "available": 345,
+        "obstructed": 26,
+        "seated": 38,
+        "reserved": 2
+      },
+      "115": {
+        "available": 132,
+        "obstructed": 15,
+        "seated": 9,
+        "reserved": 2
+      },
+      "117": {
+        "available": 348,
+        "obstructed": 25,
+        "seated": 36,
+        "reserved": 2
+      },
+      "118": {
+        "available": 295,
+        "obstructed": 30,
+        "seated": 39,
+        "reserved": 2
+      },
+      "119": {
+        "available": 135,
+        "obstructed": 13,
+        "seated": 8,
+        "reserved": 2
+      },
+      "12": {
+        "available": 353,
+        "obstructed": 23,
+        "seated": 33,
+        "reserved": 2
+      },
+      "121": {
+        "available": 322,
+        "obstructed": 46,
+        "seated": 41,
+        "reserved": 2
+      },
+      "122": {
+        "available": 316,
+        "obstructed": 20,
+        "seated": 28,
+        "reserved": 2
+      },
+      "125": {
+        "available": 126,
+        "obstructed": 19,
+        "seated": 11,
+        "reserved": 2
+      },
+      "128": {
+        "available": 132,
+        "obstructed": 16,
+        "seated": 8,
+        "reserved": 2
+      },
+      "129": {
+        "available": 115,
+        "obstructed": 24,
+        "seated": 17,
+        "reserved": 2
+      },
+      "130": {
+        "available": 135,
+        "obstructed": 15,
+        "seated": 6,
+        "reserved": 2
+      },
+      "131": {
+        "available": 355,
+        "obstructed": 24,
+        "seated": 30,
+        "reserved": 2
+      },
+      "132": {
+        "available": 333,
+        "obstructed": 35,
+        "seated": 41,
+        "reserved": 2
+      },
+      "133": {
+        "available": 295,
+        "obstructed": 32,
+        "seated": 37,
+        "reserved": 2
+      },
+      "134": {
+        "available": 116,
+        "obstructed": 22,
+        "seated": 18,
+        "reserved": 2
+      },
+      "138": {
+        "available": 331,
+        "obstructed": 40,
+        "seated": 38,
+        "reserved": 2
+      },
+      "139": {
+        "available": 129,
+        "obstructed": 17,
+        "seated": 10,
+        "reserved": 2
+      },
+      "14": {
+        "available": 307,
+        "obstructed": 23,
+        "seated": 34,
+        "reserved": 2
+      },
+      "140": {
+        "available": 314,
+        "obstructed": 45,
+        "seated": 50,
+        "reserved": 2
+      },
+      "143": {
+        "available": 114,
+        "obstructed": 25,
+        "seated": 17,
+        "reserved": 2
+      },
+      "144": {
+        "available": 124,
+        "obstructed": 25,
+        "seated": 13,
+        "reserved": 2
+      },
+      "146": {
+        "available": 131,
+        "obstructed": 20,
+        "seated": 11,
+        "reserved": 2
+      },
+      "148": {
+        "available": 302,
+        "obstructed": 18,
+        "seated": 38,
+        "reserved": 2
+      },
+      "150": {
+        "available": 299,
+        "obstructed": 20,
+        "seated": 39,
+        "reserved": 2
+      },
+      "151": {
+        "available": 131,
+        "obstructed": 24,
+        "seated": 13,
+        "reserved": 2
+      },
+      "152": {
+        "available": 309,
+        "obstructed": 25,
+        "seated": 30,
+        "reserved": 2
+      },
+      "154": {
+        "available": 310,
+        "obstructed": 16,
+        "seated": 32,
+        "reserved": 2
+      },
+      "156": {
+        "available": 300,
+        "obstructed": 24,
+        "seated": 34,
+        "reserved": 2
+      },
+      "158": {
+        "available": 131,
+        "obstructed": 18,
+        "seated": 13,
+        "reserved": 2
+      },
+      "159": {
+        "available": 148,
+        "obstructed": 21,
+        "seated": 11,
+        "reserved": 2
+      },
+      "16": {
+        "available": 337,
+        "obstructed": 35,
+        "seated": 37,
+        "reserved": 2
+      },
+      "161": {
+        "available": 129,
+        "obstructed": 20,
+        "seated": 13,
+        "reserved": 2
+      },
+      "162": {
+        "available": 130,
+        "obstructed": 24,
+        "seated": 14,
+        "reserved": 2
+      },
+      "163": {
+        "available": 147,
+        "obstructed": 20,
+        "seated": 13,
+        "reserved": 2
+      },
+      "166": {
+        "available": 304,
+        "obstructed": 26,
+        "seated": 34,
+        "reserved": 2
+      },
+      "167": {
+        "available": 320,
+        "obstructed": 10,
+        "seated": 28,
+        "reserved": 2
+      },
+      "169": {
+        "available": 315,
+        "obstructed": 12,
+        "seated": 31,
+        "reserved": 2
+      },
+      "17": {
+        "available": 135,
+        "obstructed": 15,
+        "seated": 6,
+        "reserved": 2
+      },
+      "171": {
+        "available": 138,
+        "obstructed": 18,
+        "seated": 12,
+        "reserved": 2
+      },
+      "173": {
+        "available": 145,
+        "obstructed": 22,
+        "seated": 13,
+        "reserved": 2
+      },
+      "174": {
+        "available": 308,
+        "obstructed": 28,
+        "seated": 28,
+        "reserved": 2
+      },
+      "175": {
+        "available": 310,
+        "obstructed": 14,
+        "seated": 34,
+        "reserved": 2
+      },
+      "177": {
+        "available": 153,
+        "obstructed": 18,
+        "seated": 9,
+        "reserved": 2
+      },
+      "179": {
+        "available": 113,
+        "obstructed": 31,
+        "seated": 18,
+        "reserved": 2
+      },
+      "18": {
+        "available": 352,
+        "obstructed": 26,
+        "seated": 31,
+        "reserved": 2
+      },
+      "181": {
+        "available": 140,
+        "obstructed": 25,
+        "seated": 15,
+        "reserved": 2
+      },
+      "182": {
+        "available": 137,
+        "obstructed": 27,
+        "seated": 16,
+        "reserved": 2
+      },
+      "183": {
+        "available": 140,
+        "obstructed": 15,
+        "seated": 7,
+        "reserved": 2
+      },
+      "184": {
+        "available": 133,
+        "obstructed": 16,
+        "seated": 13,
+        "reserved": 2
+      },
+      "185": {
+        "available": 128,
+        "obstructed": 22,
+        "seated": 12,
+        "reserved": 2
+      },
+      "186": {
+        "available": 150,
+        "obstructed": 19,
+        "seated": 11,
+        "reserved": 2
+      },
+      "189": {
+        "available": 308,
+        "obstructed": 26,
+        "seated": 30,
+        "reserved": 2
+      },
+      "19": {
+        "available": 360,
+        "obstructed": 20,
+        "seated": 29,
+        "reserved": 2
+      },
+      "21": {
+        "available": 123,
+        "obstructed": 22,
+        "seated": 11,
+        "reserved": 2
+      },
+      "22": {
+        "available": 297,
+        "obstructed": 31,
+        "seated": 36,
+        "reserved": 2
+      },
+      "23": {
+        "available": 334,
+        "obstructed": 30,
+        "seated": 45,
+        "reserved": 2
+      },
+      "24": {
+        "available": 128,
+        "obstructed": 17,
+        "seated": 11,
+        "reserved": 2
+      },
+      "27": {
+        "available": 122,
+        "obstructed": 22,
+        "seated": 12,
+        "reserved": 2
+      },
+      "29": {
+        "available": 122,
+        "obstructed": 20,
+        "seated": 14,
+        "reserved": 2
+      },
+      "51": {
+        "available": 132,
+        "obstructed": 19,
+        "seated": 11,
+        "reserved": 2
+      },
+      "54": {
+        "available": 145,
+        "obstructed": 21,
+        "seated": 14,
+        "reserved": 2
+      },
+      "55": {
+        "available": 139,
+        "obstructed": 26,
+        "seated": 15,
+        "reserved": 2
+      },
+      "56": {
+        "available": 137,
+        "obstructed": 27,
+        "seated": 16,
+        "reserved": 2
+      },
+      "57": {
+        "available": 310,
+        "obstructed": 26,
+        "seated": 28,
+        "reserved": 2
+      },
+      "59": {
+        "available": 301,
+        "obstructed": 27,
+        "seated": 36,
+        "reserved": 2
+      },
+      "60": {
+        "available": 137,
+        "obstructed": 14,
+        "seated": 11,
+        "reserved": 2
+      },
+      "61": {
+        "available": 312,
+        "obstructed": 11,
+        "seated": 35,
+        "reserved": 2
+      },
+      "62": {
+        "available": 138,
+        "obstructed": 19,
+        "seated": 11,
+        "reserved": 2
+      },
+      "64": {
+        "available": 157,
+        "obstructed": 14,
+        "seated": 9,
+        "reserved": 2
+      },
+      "65": {
+        "available": 308,
+        "obstructed": 15,
+        "seated": 35,
+        "reserved": 2
+      },
+      "71": {
+        "available": 296,
+        "obstructed": 28,
+        "seated": 40,
+        "reserved": 2
+      },
+      "73": {
+        "available": 315,
+        "obstructed": 13,
+        "seated": 30,
+        "reserved": 2
+      },
+      "75": {
+        "available": 141,
+        "obstructed": 23,
+        "seated": 16,
+        "reserved": 2
+      },
+      "77": {
+        "available": 124,
+        "obstructed": 28,
+        "seated": 16,
+        "reserved": 2
+      },
+      "79": {
+        "available": 311,
+        "obstructed": 22,
+        "seated": 31,
+        "reserved": 2
+      },
+      "80": {
+        "available": 132,
+        "obstructed": 19,
+        "seated": 11,
+        "reserved": 2
+      },
+      "83": {
+        "available": 142,
+        "obstructed": 15,
+        "seated": 11,
+        "reserved": 2
+      },
+      "84": {
+        "available": 154,
+        "obstructed": 15,
+        "seated": 11,
+        "reserved": 2
+      },
+      "85": {
+        "available": 293,
+        "obstructed": 32,
+        "seated": 39,
+        "reserved": 2
+      },
+      "87": {
+        "available": 292,
+        "obstructed": 21,
+        "seated": 45,
+        "reserved": 2
+      },
+      "88": {
+        "available": 139,
+        "obstructed": 18,
+        "seated": 11,
+        "reserved": 2
+      },
+      "89": {
+        "available": 306,
+        "obstructed": 30,
+        "seated": 28,
+        "reserved": 2
+      },
+      "91": {
+        "available": 303,
+        "obstructed": 31,
+        "seated": 30,
+        "reserved": 2
+      },
+      "94": {
+        "available": 150,
+        "obstructed": 18,
+        "seated": 12,
+        "reserved": 2
+      },
+      "95": {
+        "available": 135,
+        "obstructed": 22,
+        "seated": 11,
+        "reserved": 2
+      },
+      "97": {
+        "available": 149,
+        "obstructed": 12,
+        "seated": 7,
+        "reserved": 2
+      },
+      "98": {
+        "available": 121,
+        "obstructed": 28,
+        "seated": 19,
+        "reserved": 2
+      }
+    }
+  }
+}

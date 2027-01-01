@@ -1,0 +1,3238 @@
+{
+  "build": {
+    "log": "package_WalkBoard.log",
+    "sha256": {
+      "PVGAtlas.exe": "6ce1b1cc86a4a60f1013880388752ec9af75a32901235afd0ed922b35d0f4e50",
+      "PVGAtlas/Binaries/Win64/PVGAtlas.exe": "1c680311e92531762da691b8970a24e596dcf2cbc5cf2cbf352a899f281d24ec",
+      "PVGAtlas/Content/Paks/global.ucas": "b5c1880f058a05801080c59ef02e3a2509176f0a360795b4e22bc5f11e608e6f",
+      "PVGAtlas/Content/Paks/global.utoc": "7f3ea4d8558c93dabbb8beb57c0fab6bbb3401fb8502a1c1b03dfab52d7708ac",
+      "PVGAtlas/Content/Paks/PVGAtlas-Windows.pak": "b98bc3965c08e71d523dec05b1de9a6dfbcc76dae3bdf9fc96f5202cc4cf43ed",
+      "PVGAtlas/Content/Paks/PVGAtlas-Windows.ucas": "d45dd7b48ed1cd03ce292633e79a3896ddb9ff230f3e80945085c7420e71422f",
+      "PVGAtlas/Content/Paks/PVGAtlas-Windows.utoc": "d83d88f3b3788a5e6bc31faebfaf368c79cb569761f20ee9cd7e7b3f435a92cb"
+    }
+  },
+  "interactive": [
+    "default",
+    "esc",
+    "sunset",
+    "modal",
+    "midnight",
+    "drag",
+    "time-wrap",
+    "clock-rate",
+    "exposure",
+    "resume",
+    "auto-clock-midnight",
+    "defaults-confirm",
+    "defaults",
+    "movement-tab",
+    "speed-sliders",
+    "mouse",
+    "graphics-tab",
+    "quality",
+    "fps-vsync",
+    "lens-hud",
+    "audio-tab",
+    "audio-controls",
+    "bindings-tab",
+    "quit-dialog",
+    "cancel-quit",
+    "reset-applied",
+    "takeoff",
+    "jump-peak",
+    "landing-single",
+    "walk-speed",
+    "sprint-speed",
+    "in-place-flight",
+    "fly-lift",
+    "fly-through-roof",
+    "flight-settings",
+    "fall-over-roof",
+    "underground",
+    "station-return",
+    "M-floor",
+    "M-views",
+    "indoor-51",
+    "M-exterior-list",
+    "M-airfield",
+    "module-tab",
+    "module-scope",
+    "cross-to-viewpoint",
+    "flight-map",
+    "flight-views",
+    "flight-indoors",
+    "cross-to-terminal",
+    "search-consumes-letters",
+    "search-back",
+    "airfield-travel",
+    "fall-on-location",
+    "hud-off",
+    "esc-without-hud",
+    "saved",
+    "save-all",
+    "inside-click",
+    "inside-keys",
+    "scenic-jump",
+    "jump-paused",
+    "airborne-flight",
+    "scenic-land"
+  ],
+  "reload": [
+    "restart-clock",
+    "restart-preferences",
+    "restart-optics"
+  ],
+  "airfield": [
+    "level",
+    "direct",
+    "next",
+    "reverse",
+    "strip",
+    "strip",
+    "strip",
+    "strip",
+    "strip",
+    "lighting",
+    "lighting",
+    "lighting",
+    "quality",
+    "help",
+    "flight",
+    "tour",
+    "map",
+    "measure",
+    "mapZoom",
+    "jump",
+    "gallery",
+    "galleryKeys",
+    "galleryClick",
+    "mapClose",
+    "home"
+  ],
+  "ground": [
+    "walkplus-start",
+    "raw-model",
+    "17R-35L",
+    "17L-35R",
+    "16R-34L",
+    "16L-34R",
+    "15-33",
+    "taxi",
+    "apron",
+    "east-apron",
+    "infield",
+    "low-flight",
+    "below-ground",
+    "lower-road",
+    "upper-road",
+    "frontage",
+    "ramp",
+    "T1",
+    "T1-wing",
+    "T2",
+    "S1",
+    "S2",
+    "T3-skin",
+    "aircraft",
+    "canal",
+    "estuary",
+    "gravity",
+    "rest-height",
+    "curved-roof",
+    "roof-jump",
+    "eave-fall",
+    "eave-land",
+    "railing-at-speed",
+    "rail-slide",
+    "terminal-wall",
+    "pavement-walk",
+    "pavement-edge",
+    "door-roundtrips",
+    "viewpoint-drops",
+    "ceiling-query",
+    "V-drop",
+    "V-ground",
+    "space-single",
+    "W-sprint",
+    "R-anchor",
+    "noclip-through-ground",
+    "recover-same-xy",
+    "M-exterior",
+    "H-exterior",
+    "indoor-return",
+    "up-through-T1",
+    "over-T1",
+    "pause-fall",
+    "roof-no-teleport",
+    "midjump-takeoff",
+    "midjump-drop",
+    "search-from-roof",
+    "runway-shortcut",
+    "runway-shortcut",
+    "runway-shortcut",
+    "runway-shortcut",
+    "runway-shortcut",
+    "map-ground"
+  ],
+  "measurements": [
+    "T1 x=-133.202 z0=36.197 z1=35.351",
+    "curb x=-69.2220 y=1449.0000 z=11.9920",
+    "facade x=-322.1920 z=-0.0040",
+    "viewpoints=64 failures=0",
+    "jump=0.74357 speed=3.3593"
+  ],
+  "site_tests": [
+    [
+      "17R-35L",
+      "4",
+      "0.0450",
+      "0.0000000"
+    ],
+    [
+      "17L-35R",
+      "5",
+      "0.0450",
+      "0.0000000"
+    ],
+    [
+      "16R-34L",
+      "6",
+      "0.0450",
+      "0.0000000"
+    ],
+    [
+      "16L-34R",
+      "7",
+      "0.0450",
+      "0.0000000"
+    ],
+    [
+      "15-33",
+      "8",
+      "0.0450",
+      "0.0000000"
+    ],
+    [
+      "taxi",
+      "9",
+      "0.0090",
+      "0.0000000"
+    ],
+    [
+      "apron",
+      "10",
+      "0.0010",
+      "0.0000000"
+    ],
+    [
+      "east-apron",
+      "10",
+      "0.0010",
+      "0.0000000"
+    ],
+    [
+      "infield",
+      "1",
+      "-0.1280",
+      "0.0000000"
+    ],
+    [
+      "low-flight",
+      "1",
+      "-0.1280",
+      "0.0000000"
+    ],
+    [
+      "below-ground",
+      "1",
+      "-0.1280",
+      "0.0000000"
+    ],
+    [
+      "lower-road",
+      "11",
+      "0.0730",
+      "0.0000000"
+    ],
+    [
+      "upper-road",
+      "11",
+      "6.1996",
+      "0.0000000"
+    ],
+    [
+      "frontage",
+      "11",
+      "12.0400",
+      "0.0000000"
+    ],
+    [
+      "ramp",
+      "11",
+      "1.2057",
+      "0.0000000"
+    ],
+    [
+      "T1",
+      "13",
+      "36.1969",
+      "0.0000000"
+    ],
+    [
+      "T1-wing",
+      "13",
+      "24.4000",
+      "0.0000000"
+    ],
+    [
+      "T2",
+      "14",
+      "36.1062",
+      "0.0000000"
+    ],
+    [
+      "S1",
+      "15",
+      "38.9476",
+      "0.0000000"
+    ],
+    [
+      "S2",
+      "16",
+      "35.9974",
+      "0.0000000"
+    ],
+    [
+      "T3-skin",
+      "17",
+      "42.8775",
+      "0.0000000"
+    ],
+    [
+      "aircraft",
+      "20",
+      "8.2333",
+      "0.0000000"
+    ],
+    [
+      "canal",
+      "3",
+      "-0.0890",
+      "0.0000000"
+    ],
+    [
+      "estuary",
+      "3",
+      "-2.1000",
+      "0.0000000"
+    ]
+  ],
+  "samples": 399150,
+  "doors": 24,
+  "ground_sha256": "9d4e7e4860c09f4d170749f93e8ceff24280da138262047429058925c222cc6a",
+  "walk": {
+    "targets": 32,
+    "metres": 13396.0,
+    "captures": 96,
+    "changes": 37,
+    "passed": [
+      "start",
+      "sound",
+      "walk",
+      "restart",
+      "S1",
+      "S2",
+      "interchange",
+      "exhibit",
+      "station",
+      "indoor-plan",
+      "facility-filter",
+      "guide",
+      "follow-on",
+      "steer",
+      "resume",
+      "manual",
+      "guide-ready",
+      "cancel-guide",
+      "mute",
+      "night",
+      "help",
+      "outside",
+      "sealed-at-speed",
+      "reenter",
+      "directory",
+      "search-open",
+      "search-gate",
+      "jump-code",
+      "search-service",
+      "search-bag",
+      "search-guide",
+      "place-ids",
+      "chinese-query",
+      "wide-query",
+      "seat-marker",
+      "free-seat",
+      "seated",
+      "pa-off",
+      "pa-on",
+      "stood-up",
+      "TrainT2Intl",
+      "S2_G171",
+      "S2heart",
+      "S2_H170",
+      "Whale",
+      "Wuzhou",
+      "Start",
+      "restH105",
+      "restG139",
+      "T11A",
+      "AssistT1",
+      "Post1",
+      "Ride6",
+      "Ping16",
+      "rest25–26",
+      "Aviation",
+      "arrived-at-landing",
+      "CoachNorth",
+      "Street3S",
+      "arrived-at-landing",
+      "CoachSouth",
+      "Post2",
+      "Bank2",
+      "PingD65",
+      "Museum",
+      "Porcelain",
+      "C77baby",
+      "C77play",
+      "RideC77",
+      "RideH183",
+      "S2_G171",
+      "belt28",
+      "Power2A",
+      "T22A",
+      "stereo-mix"
+    ]
+  },
+  "follow": {
+    "targets": 32,
+    "metres": 13383.98,
+    "captures": 47,
+    "changes": 37,
+    "passed": [
+      "start",
+      "sound",
+      "walk",
+      "restart",
+      "S1",
+      "S2",
+      "interchange",
+      "exhibit",
+      "station",
+      "indoor-plan",
+      "facility-filter",
+      "guide",
+      "follow-on",
+      "steer",
+      "resume",
+      "manual",
+      "guide-ready",
+      "cancel-guide",
+      "mute",
+      "night",
+      "help",
+      "outside",
+      "sealed-at-speed",
+      "reenter",
+      "directory",
+      "search-open",
+      "search-gate",
+      "jump-code",
+      "search-service",
+      "search-bag",
+      "search-guide",
+      "place-ids",
+      "chinese-query",
+      "wide-query",
+      "seat-marker",
+      "free-seat",
+      "seated",
+      "pa-off",
+      "pa-on",
+      "stood-up",
+      "TrainT2Intl",
+      "S2_G171",
+      "S2heart",
+      "S2_H170",
+      "Whale",
+      "Wuzhou",
+      "Start",
+      "restH105",
+      "restG139",
+      "T11A",
+      "AssistT1",
+      "Post1",
+      "Ride6",
+      "Ping16",
+      "rest25–26",
+      "Aviation",
+      "CoachNorth",
+      "Street3S",
+      "CoachSouth",
+      "Post2",
+      "Bank2",
+      "PingD65",
+      "Museum",
+      "Porcelain",
+      "C77baby",
+      "C77play",
+      "RideC77",
+      "RideH183",
+      "S2_G171",
+      "belt28",
+      "Power2A",
+      "T22A",
+      "stereo-mix"
+    ]
+  },
+  "routes": {
+    "ok": 15744,
+    "failed": 0,
+    "legs": 70636,
+    "parts": 477418,
+    "metres": 13081584
+  },
+  "browser": [
+    {
+      "width": 1440,
+      "result": {
+        "widths": [
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1344,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920
+        ],
+        "night": [
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920
+        ],
+        "links": [
+          "#catalogue",
+          "#keys",
+          "空间依据.md",
+          "画面/night.png",
+          "使用说明.txt",
+          "空间依据.md",
+          "核验记录.md"
+        ],
+        "lineErrors": [],
+        "overflow": 0,
+        "counts": [
+          1261,
+          18,
+          143
+        ],
+        "routeChecks": [
+          [
+            "T1　10 号登机口",
+            10
+          ],
+          [
+            "旅客的神态",
+            6
+          ],
+          [
+            "T1　出发大厅",
+            11
+          ],
+          [
+            "T2　出发大厅",
+            10
+          ],
+          [
+            "跑道中心线",
+            10
+          ],
+          [
+            "C75　长须鲸展",
+            9
+          ]
+        ],
+        "cabins": {
+          "models": 7,
+          "stand": 103,
+          "places": 26361,
+          "free": 21653,
+          "obstructed": 2295,
+          "reserved": 206,
+          "taken": 2207
+        }
+      },
+      "terms": {
+        "T1S1": "S1 2F\nS1 卫星厅 · H 区 国内候机\nP2295",
+        "T2S2": "S2 2F\nS2 卫星厅 · H 区 国内候机\nP2307",
+        "APMT1": "T1 3F\nT1 · 国内捷运扶梯\nP2286\nT1 B1\nT1 B1 · 国内站厅\nP2287\nT1 B1\nT1 捷运问讯处 · 国内\nP2288\nT1 B1\nT1 ",
+        "APMT1B": "T1 B1\nT1 B1 · 国内站厅\nP2287",
+        "APMS1H": "S1 2F\nS1 卫星厅 · H 区 国内候机\nP2295",
+        "捷运": "T1 3F\nT1 · 国内捷运扶梯\nP2286\nT1 B1\nT1 B1 · 国内站厅\nP2287\nT1 B1\nT1 捷运问讯处 · 国内\nP2288\nT1 B1\nT1 ",
+        "问讯": "T1 1F\n问讯处 · 近7号门\nP1252\nT2 1F\n问讯处 · 近21号门\nP1295\nT2 1F\n问讯处 · 近28号门\nP1297\nT2 2F\n问讯处 · 近",
+        "G171": "S2 3F\nG171　CA7940 · NRT\nP2125\nS2 3F\nG171 · 候机座席\nP2285\nS2 3F\n上海礼物 · 近G171\nP1979\nS2 3F",
+        "H105": "S1 2F\nH105　MU1874 · TAO\nP1867\nS1 2F\nH105 过夜休息区\nP1868\nS1 2F\nH105 · 动感单车体验区\nP2242\nS1 2",
+        "BOARD": "T1 3F\n10　MU1010 · TFU\nP1547\nS1 2F\nH105　MU1874 · TAO\nP1867\nS2 3F\nG171　CA7940 · NRT\nP2",
+        "C919": "S1 2F\nH105　MU1874 · TAO\nP1867\nT1 3F\n1　MU1001 · TAO\nP1538\nT1 3F\n4　MU1004 · CKG\nP1541\n",
+        "MU1010": "T1 3F\n10　MU1010 · TFU\nP1547",
+        "A350": "T1 3F\n10　MU1010 · TFU\nP1547\nT1 3F\n6　MU1006 · CKG\nP1543\nT1 3F\n12　MU1012 · PEK\nP1549\nT",
+        "SZX": "T2 2F\nC65　CA5065 · SZX\nP1693\nT2 2F\nC75　CZ5075 · SZX\nP1698\nT2 2F\nC83　CA5083 · SZX\nP17",
+        "ＢＡＧ２８": "T2 2F\n28 号行李转盘\nP1210"
+      },
+      "errors": []
+    },
+    {
+      "width": 920,
+      "result": {
+        "widths": [
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1344,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920
+        ],
+        "night": [
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920
+        ],
+        "links": [
+          "#catalogue",
+          "#keys",
+          "空间依据.md",
+          "画面/night.png",
+          "使用说明.txt",
+          "空间依据.md",
+          "核验记录.md"
+        ],
+        "lineErrors": [],
+        "overflow": 0,
+        "counts": [
+          1261,
+          18,
+          143
+        ],
+        "routeChecks": [
+          [
+            "T1　10 号登机口",
+            10
+          ],
+          [
+            "旅客的神态",
+            6
+          ],
+          [
+            "T1　出发大厅",
+            11
+          ],
+          [
+            "T2　出发大厅",
+            10
+          ],
+          [
+            "跑道中心线",
+            10
+          ],
+          [
+            "C75　长须鲸展",
+            9
+          ]
+        ],
+        "cabins": {
+          "models": 7,
+          "stand": 103,
+          "places": 26361,
+          "free": 21653,
+          "obstructed": 2295,
+          "reserved": 206,
+          "taken": 2207
+        }
+      },
+      "terms": {
+        "T1S1": "S1 2F\nS1 卫星厅 · H 区 国内候机\nP2295",
+        "T2S2": "S2 2F\nS2 卫星厅 · H 区 国内候机\nP2307",
+        "APMT1": "T1 3F\nT1 · 国内捷运扶梯\nP2286\nT1 B1\nT1 B1 · 国内站厅\nP2287\nT1 B1\nT1 捷运问讯处 · 国内\nP2288\nT1 B1\nT1 ",
+        "APMT1B": "T1 B1\nT1 B1 · 国内站厅\nP2287",
+        "APMS1H": "S1 2F\nS1 卫星厅 · H 区 国内候机\nP2295",
+        "捷运": "T1 3F\nT1 · 国内捷运扶梯\nP2286\nT1 B1\nT1 B1 · 国内站厅\nP2287\nT1 B1\nT1 捷运问讯处 · 国内\nP2288\nT1 B1\nT1 ",
+        "问讯": "T1 1F\n问讯处 · 近7号门\nP1252\nT2 1F\n问讯处 · 近21号门\nP1295\nT2 1F\n问讯处 · 近28号门\nP1297\nT2 2F\n问讯处 · 近",
+        "G171": "S2 3F\nG171　CA7940 · NRT\nP2125\nS2 3F\nG171 · 候机座席\nP2285\nS2 3F\n上海礼物 · 近G171\nP1979\nS2 3F",
+        "H105": "S1 2F\nH105　MU1874 · TAO\nP1867\nS1 2F\nH105 过夜休息区\nP1868\nS1 2F\nH105 · 动感单车体验区\nP2242\nS1 2",
+        "BOARD": "T1 3F\n10　MU1010 · TFU\nP1547\nS1 2F\nH105　MU1874 · TAO\nP1867\nS2 3F\nG171　CA7940 · NRT\nP2",
+        "C919": "S1 2F\nH105　MU1874 · TAO\nP1867\nT1 3F\n1　MU1001 · TAO\nP1538\nT1 3F\n4　MU1004 · CKG\nP1541\n",
+        "MU1010": "T1 3F\n10　MU1010 · TFU\nP1547",
+        "A350": "T1 3F\n10　MU1010 · TFU\nP1547\nT1 3F\n6　MU1006 · CKG\nP1543\nT1 3F\n12　MU1012 · PEK\nP1549\nT",
+        "SZX": "T2 2F\nC65　CA5065 · SZX\nP1693\nT2 2F\nC75　CZ5075 · SZX\nP1698\nT2 2F\nC83　CA5083 · SZX\nP17",
+        "ＢＡＧ２８": "T2 2F\n28 号行李转盘\nP1210"
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "result": {
+        "widths": [
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1344,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920
+        ],
+        "night": [
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920,
+          1920
+        ],
+        "links": [
+          "#catalogue",
+          "#keys",
+          "空间依据.md",
+          "画面/night.png",
+          "使用说明.txt",
+          "空间依据.md",
+          "核验记录.md"
+        ],
+        "lineErrors": [],
+        "overflow": 0,
+        "counts": [
+          1261,
+          18,
+          143
+        ],
+        "routeChecks": [
+          [
+            "T1　10 号登机口",
+            10
+          ],
+          [
+            "旅客的神态",
+            6
+          ],
+          [
+            "T1　出发大厅",
+            11
+          ],
+          [
+            "T2　出发大厅",
+            10
+          ],
+          [
+            "跑道中心线",
+            10
+          ],
+          [
+            "C75　长须鲸展",
+            9
+          ]
+        ],
+        "cabins": {
+          "models": 7,
+          "stand": 103,
+          "places": 26361,
+          "free": 21653,
+          "obstructed": 2295,
+          "reserved": 206,
+          "taken": 2207
+        }
+      },
+      "terms": {
+        "T1S1": "S1 2F\nS1 卫星厅 · H 区 国内候机\nP2295",
+        "T2S2": "S2 2F\nS2 卫星厅 · H 区 国内候机\nP2307",
+        "APMT1": "T1 3F\nT1 · 国内捷运扶梯\nP2286\nT1 B1\nT1 B1 · 国内站厅\nP2287\nT1 B1\nT1 捷运问讯处 · 国内\nP2288\nT1 B1\nT1 ",
+        "APMT1B": "T1 B1\nT1 B1 · 国内站厅\nP2287",
+        "APMS1H": "S1 2F\nS1 卫星厅 · H 区 国内候机\nP2295",
+        "捷运": "T1 3F\nT1 · 国内捷运扶梯\nP2286\nT1 B1\nT1 B1 · 国内站厅\nP2287\nT1 B1\nT1 捷运问讯处 · 国内\nP2288\nT1 B1\nT1 ",
+        "问讯": "T1 1F\n问讯处 · 近7号门\nP1252\nT2 1F\n问讯处 · 近21号门\nP1295\nT2 1F\n问讯处 · 近28号门\nP1297\nT2 2F\n问讯处 · 近",
+        "G171": "S2 3F\nG171　CA7940 · NRT\nP2125\nS2 3F\nG171 · 候机座席\nP2285\nS2 3F\n上海礼物 · 近G171\nP1979\nS2 3F",
+        "H105": "S1 2F\nH105　MU1874 · TAO\nP1867\nS1 2F\nH105 过夜休息区\nP1868\nS1 2F\nH105 · 动感单车体验区\nP2242\nS1 2",
+        "BOARD": "T1 3F\n10　MU1010 · TFU\nP1547\nS1 2F\nH105　MU1874 · TAO\nP1867\nS2 3F\nG171　CA7940 · NRT\nP2",
+        "C919": "S1 2F\nH105　MU1874 · TAO\nP1867\nT1 3F\n1　MU1001 · TAO\nP1538\nT1 3F\n4　MU1004 · CKG\nP1541\n",
+        "MU1010": "T1 3F\n10　MU1010 · TFU\nP1547",
+        "A350": "T1 3F\n10　MU1010 · TFU\nP1547\nT1 3F\n6　MU1006 · CKG\nP1543\nT1 3F\n12　MU1012 · PEK\nP1549\nT",
+        "SZX": "T2 2F\nC65　CA5065 · SZX\nP1693\nT2 2F\nC75　CZ5075 · SZX\nP1698\nT2 2F\nC83　CA5083 · SZX\nP17",
+        "ＢＡＧ２８": "T2 2F\n28 号行李转盘\nP1210"
+      },
+      "errors": []
+    }
+  ],
+  "screens": {
+    "belt.png": "c7090ae6ad24a94d136df7db98eb5a14f6fc6d4b82c1f6b1cef21e348835a946",
+    "C919入口.png": "87be0b4ef4f8c419a63e0870b7ebf047f80241c23eb6d93162ab1244a75d4f8f",
+    "C919廊桥.png": "4b65ac134fd8330aa9b407f156f9960b05e12253c23bcd517f2619ac80b0d62b",
+    "family.png": "fd74b6d0cb62c096de748d60a20e06df56c55f632f2030eb6f740defdbc6841e",
+    "hub.png": "882ee688d1327af0a127a38bc4ed0cf63390d2da3636c17fd815b1ef81cf3356",
+    "night.png": "9e5fd59c9199ec2fe318e044a9e9a3ad14ab944de822f0d21807f94e670775c3",
+    "porcelain.png": "b0c077a33ea91e0d41af3fff4d9cf2440533718c90d0b469133ccf505e721ad4",
+    "rail.png": "de07f5ed31febe6ae63c3c7f15f091b302b19a70923329df0e714dfae146a758",
+    "s1.png": "f882bf4b57529fd3098e9350b1fa46c270f29f836808bb59edbe47e510c90aaa",
+    "S1上行扶梯.png": "d2cd7ca190371b8398228c10c26af8b3d81c19e20aff46bc80d9f4a6a90a514d",
+    "S1出站.png": "1c5d0240f2476ff7ba929b61d9763eda3f28f1c66d8692df9efea57d7a6758bf",
+    "S1国际出站.png": "6fddd1e1391b1f49527b440f9181fbd2ec75b28a1fbea620307bd2505d167933",
+    "S1屋顶.png": "9ef9dc22e3c9be243b159b12c426921cfc4b6a8c58fb66c505eab79b7ccad8a3",
+    "S1登机口.png": "cd0b057d66ce4b75a7b0dd2333be55c59fa63f6fcd087016f5db00b6fcc429a7",
+    "S1站厅.png": "87d3d46e5a614c5059cdd2951e9263c0afaa18fdd75c4f9e7fd04bc4381e0472",
+    "S1返程.png": "0f8554a1d1be22b4c7d65007447cdd181f4881ea3719bb98033e656d92737e88",
+    "s2.png": "670bd8b557172b92a0be9214883225fe8ae85a26f9bf9511e3a237bf836d4435",
+    "S2出站.png": "b2744949ca187ffcb64fd5a477a3f685be816a7af3c3b6c938793e5853143b4d",
+    "S2国际出站.png": "3c5ca9652786bcc3181854df717f6d399c82fc2379b27121c550861dbb35b24a",
+    "S2屋顶.png": "51399e64fe5554b56caae8a480c605355da1e65919b8a60aaffbd6e76e6d8c99",
+    "S2站厅.png": "85087a195d33dfab33074cb8daad3548285bbd42cecae8d91143f90415340df4",
+    "S2返程.png": "429cca1e2ddb6422b988b620b0147d1adf51f9830cfa847f30790e2096e97c14",
+    "t1.png": "c6209a0d889da71f9af5f741ac77394916c410e0d60c8bc8bc23e4dc38e8a715",
+    "T1国际入口.png": "21bbafc756d144b09716223baf0fadbf978d2f1809d7c4c3f66a2ff344919d98",
+    "T1国际站厅.png": "5ee01a062fa6033f9819509d10704a7dbae8758dfd9ee0f253c9ae9477223ce7",
+    "T1屋顶.png": "04ec9221238cf91be9eca38d1fc16d9eea16b5386b7eb615704fe986de2c4053",
+    "T1扶梯.png": "18ab7190fbc79bd51da21ddcfe4622103878fc3632cfd903da833b567c932c71",
+    "T1站厅.png": "02686b8c8842886e5a84c98f0d239df6315b6862df043e37c0a132347dfb76b8",
+    "T1问讯.png": "753fdc1c1f04f3db1eda9f7f766b861ef0135a81617348832f88c1ae147f1a3e",
+    "T1饮水.png": "7f6c5845ab501c3824b4db8cffcb3a90a4803268699fac3dbcf73eb11f3e5328",
+    "T1黄昏.png": "24c68ae3e626ce2dc3c1ede3db269b92136f7fe3c51157599ad0679e0b02318c",
+    "t2.png": "629d542be698b68a51ff6d2ac72b8e75955b22724c4e3551fe1613a420e2db00",
+    "T2国际入口.png": "6f1bb97a39e8827d4bbde5a0aecbaa933ffbe724ef35065a2d8600d61661b8ce",
+    "T2屋顶.png": "eba2b687c3a4d34999f443b3d4bc738af6a6ef85043a0252af636d26d91d86ae",
+    "T2扶梯.png": "933720a548106a17cdb4eb30ee5c8cc38edfe2d616622cddeb3caa254b843a1f",
+    "T2站厅.png": "3e739da5611cce5c8d9682b116b9472346144fdb7d392428e4bdbffb10763c9c",
+    "T2问讯.png": "bbb88f974411444714971c7d46f2657da29107fc317cff2470909f84e049d7cb",
+    "whale.png": "f4b7261fb7f9aad00be940d6c41c9337f142f9bf130495d160196c5c6217bcb9",
+    "window.png": "562ecb2afd2811c2ae258297c82be9827a3a83181389470f591d78f8441d98f6",
+    "东线国际站台.png": "1174b78089282decf839ae96ac67930c5e16d9525d9b70d75bfa0b3b6326b40e",
+    "东线扶梯.png": "6f2b8c8983658049edbf2e1a800155090aa1aea30f80de7023c68fc005a25106",
+    "东线站台门.png": "e23c86e3f45518e95d4c4fef2f1caa6b0e43bd7a0a9f1c954ed14976cfdb49ac",
+    "东线行驶.png": "b5daf18fb847bd4e66be27bcdb4d977e5bc65f2db95ebb108909f02ecdaa213c",
+    "乘务员.png": "4dcc997acb25d876407bff7784ba7020592412d49f4de32c71a06e874d191912",
+    "乘务员侧面.png": "d5569619c746b561a69ec4cfc668d47e5b05d1af6f89854d3173a4ebaed87056",
+    "候机区.png": "9ef5e28b37e2a21aa5a9c268a1df869e1c6a81dd852dfa2446092fa146ae307c",
+    "候机听歌.png": "b1378b1ea455d13928fc3c342b102c960add9aa2d132d55160551f255e414ea9",
+    "候机旅客.png": "dc94f30cdacd6a4eeb016198b6fd84b1584c59e5c8aa05e07938ba638c7b3c6a",
+    "候机阅读.png": "31dc3bbcdef5236bbde56fb41964be46e16afc05c9047ac055d1e96ee5bf14c9",
+    "停机坪.png": "969446ed7546c6bd0ced6e5862a82ff315d862e5fc239c68242631b8564f2c76",
+    "全场地图.png": "574717529e93c73f9b5b2d0dcf8c773bcc3b6c3067455ab40e933488047b60ea",
+    "卫星厅登机.png": "9dc74b9603cdf468b67d8e908c99e7eb2798fb918f1465f80294fcff2f6cca33",
+    "卫星厅舱门.png": "db9130d689903ba27f30b207d7cc37af6fd64b206ba1b10750b45cf1248b6c26",
+    "咖啡.png": "9a75939bf81c52601a2668ba524f4bd63e0dece0829b7fdbc4c40399c89b637b",
+    "地勤.png": "0aa6f25bdb3613fa5f704fe82a0b8d3a70b1be7b09affca4ecfb13211ea42664",
+    "地勤近景.png": "a49fe45483100388476fc905886aebf3418c56fd335b92fd57c1225e9a4fe4b0",
+    "夜间乘务员.png": "be3f77cbdadfa25118961bf57f71eff1e884f41405aaa3bb3757f58e2b539f1e",
+    "夜间乘务员侧面.png": "1336722d6454c225d472e3132297b21cab68ed2eb2e4b024cf82d1b196381104",
+    "夜间卫星厅登机.png": "4e3263fe01a81a4e5b62727aaf40224ade751fb339d45c8234fb14f0be2039d9",
+    "夜间地勤.png": "92ff52f461de664805896c0e7f1ca8d0fc5dfc019d4efd4be77c4469c4256d34",
+    "夜间客舱.png": "2da5dce7efe271abe834b1c6ec662eb726d00428da494518e444622aa52d3d85",
+    "夜间廊桥.png": "8e38452fa8d58d8d2dea08065cbd6279571afb44b333ba66e9d1d4a4b1a99c7a",
+    "夜间机坪.png": "e51a8bb28311ecde7221fce86f546e17cafbe9bea90ee205f4ad5bcf03652f11",
+    "夜间检票.png": "f4b4d5b33aa70426db0bb0e45c30a47b5ff333a723cfb4b6c7efddc4fb9631f9",
+    "夜间登机口.png": "065ef1959c939f4900336c0a1fc26396ac23f367e3e3ef4a8c19a4726c2b7975",
+    "夜间站厅.png": "5cad903aa0037e2b18dfdfa596d7decfd7dd1a845c832bd728df012020c29305",
+    "夜间耳机.png": "8af0b9234e87ee638f5520012b1e5e9ad2ce39a5e160b5d1a70cadece6272eaa",
+    "夜间舱门.png": "8de0e72c4cd9078483abaadd4bb1147a72914b4ab8107338102380398ecf87eb",
+    "夜间舷窗.png": "2f5713b9e26ff8dd5142504f1b08c4de892730f286e3b10cbd90beb7449482b6",
+    "夜间车厢.png": "3fb05ac59738add1f026ee58c888707ca093171299885bce4a7d0f7602904e9a",
+    "夜间连廊.png": "63f72d919fab38b620cd7a63eb060998501c3ac579a5cb901264f17bd33fa710",
+    "客舱.png": "cc072980a04035da83b4e5f3118ce312570d05746e08062f7ed0cdd9bd034fa9",
+    "客舱入口.png": "d5c63615009355fc21e42c438b7cd4e2def4014f1c3065103e1f6a600d96dbec",
+    "室内观景.png": "0b11fec9366be95fad0d7e216782c9aaae813c5afb7213169bf4a5b0d8506e65",
+    "室外操作.png": "5db715ffa58d98c6776efbe7c58ac017c0280c777830103ef0f7e30318e37771",
+    "廊桥.png": "d6ba248ab116b61f940d59dc786120832e69daa09931e99324e3c2bb6a81087d",
+    "廊桥地图.png": "815590fec08be7005975a479cd90029270d1dde2cf3c32cb638b02bdba16c5af",
+    "扶梯下行.png": "401bdb1f26bff8227755e4b95c83d5d9bb3e476297cd6bca1eebde76c4ba77a3",
+    "扶梯出口.png": "7cb035e7046bde2e25bab382eece29f0fb0f86c69b7bf06bfd82ac05df0df403",
+    "抵达S1.png": "91248d4e5c1be39a5e274ad3e77d0cbf95d7acf38e70f18f902265542cc6a7a3",
+    "操作设置.png": "3b30f9d5f777a20d301cf8b8b0be028d5e409f3aaaf69d7799cac9392937dc96",
+    "旅客地点.png": "cc2d25016c59ed9f28467e7545b26d942193a4d7ec6f83fdb63d2a79742a8a13",
+    "旅客近景.png": "524219c93f14aa457660bc810048ff2a2a88b5d578f6be22fd4d95f1abb54192",
+    "时间设置.png": "a804a7d58db9036151e12b7eae8e3fe303d238c2bceb5bb3713b93d8e733c0e3",
+    "机内视角.png": "85c819efe08a1865b03454b70c924aad1cfaac532756e281592d6c6055ed9e76",
+    "机场外景.png": "1f8097c1c52be215537bec1e51356fef1f2e3f42e5cf49e07d46cca124bb1df7",
+    "桥下.png": "001edb9a01858abc02b6b34a6e1239deae7e3afb35a59be09d2634ef6062955e",
+    "检票.png": "9ba20d4cfe36522ed5ebd4f23e5267a490d57099c309ca44be66a95d83248464",
+    "楼前道路.png": "fd367518aae14681e77b792dbe56048b4dc813a0fddd28099b3af23badb7e61d",
+    "楼层图.png": "10d0f080299eba42820f3cd516d1bcf145ef65877d5f92909a3e36a8b9d28988",
+    "滑行道.png": "4598be0d49bae3399ef5da9067f45d99f93f78f15e6642de30326360acbbab5d",
+    "登机口.png": "617f5ca50de217ae2ec5deadfe0baaf2abe5d33f86f3db8547fe5c5a892d59b5",
+    "耳机.png": "2791160839b32cacd7dc0e8d1cfc26227ef5fef763473a4da19057883b750987",
+    "舱内过道.png": "346911264411c7c5976fffe235f42973d6694b8de10b677d3274063395726b07",
+    "舱门.png": "e942dbd98f0d2437e117e7957162e8f8c04e9d424ba503c0a33ec7b389a22081",
+    "草地.png": "2a34420b8157336dc804520acaffca273c85350c6b623e08c67703fe3b55dc50",
+    "西线国际站台.png": "803a39ebe6e09a416e9626a7437e78d0a21fd94a86a84dda8679af7c4cbb6251",
+    "西线站台门.png": "a07c3fa8d5a38601b83538ba2199c1738210e0a6519938f4a31183fbb4053fc4",
+    "西线行驶.png": "c03711ac8d95265951050d25a4ba98c48c49e9f27f8eec33a9828c8f3477eb13",
+    "西线车厢.png": "bfa917cc4bb296c37aa55404bb2bd265165a066b3336fe81233ff0dfa791f22e",
+    "跑道.png": "1fd153f81a4fa954040e7411c5ffb3b9afd4def587e1473fc0400f0003d5c742",
+    "车门联动.png": "2c2d9d679e35de371a5d24350747c86554e56feb67b7fb61a878be36810c1577",
+    "连廊.png": "2e1c7a3817e3ed730ce19ed4961b8488d7f7d4121d20f720c53a3ec3b914d334",
+    "选座.png": "75948f1198a8f2337d29397691ef204891f59d0afcbb1b4b4a74868f13d963cd",
+    "阅读.png": "2278622e8af60305fa1316530050cca1a857854e67a95c1c181f42f1d9d64b04",
+    "靠窗.png": "b9bc0e4fae037870db95c7f6952e5131531502788a637b3b87c51d6e89689ec1",
+    "靠窗座位.png": "c9d4d235e1c6275b96441d2f8726ecce298dfb266cbff0bbd3972955b95c42bb",
+    "高架.png": "7a91dd0cb863f6bd1841b8685284ec91eb2c0425370cef1ac996fcaa509b46de"
+  },
+  "metro": {
+    "checks": [
+      "loaded-assemblies",
+      "public-places",
+      "room-index",
+      "quick-f4",
+      "manual-takeover",
+      "tread-motion",
+      "walk-onto-escalator",
+      "accelerated-descent",
+      "manual-b1",
+      "platform-reach",
+      "e-to-board",
+      "tunnel-road-clearance",
+      "look-in-car",
+      "pause",
+      "pause-holds-train",
+      "resume",
+      "flight-clears-moving-train",
+      "every-door-both-directions",
+      "every-flight-both-directions",
+      "1_start",
+      "1_destination",
+      "1_escalators",
+      "1_transfer",
+      "1_continuous",
+      "2_start",
+      "2_destination",
+      "2_escalators",
+      "2_transfer",
+      "2_continuous",
+      "3_start",
+      "3_destination",
+      "3_escalators",
+      "3_transfer",
+      "3_continuous",
+      "4_start",
+      "4_destination",
+      "4_escalators",
+      "4_transfer",
+      "4_continuous",
+      "5_start",
+      "5_destination",
+      "5_escalators",
+      "5_transfer",
+      "5_continuous",
+      "6_start",
+      "6_destination",
+      "6_escalators",
+      "6_transfer",
+      "6_continuous",
+      "7_start",
+      "7_destination",
+      "7_escalators",
+      "7_transfer",
+      "7_continuous",
+      "8_start",
+      "8_destination",
+      "8_escalators",
+      "8_transfer",
+      "8_continuous",
+      "stereo-audio"
+    ],
+    "parts": {
+      "T1B": {
+        "Gate": 8,
+        "Cab": 14,
+        "sign": 4,
+        "Door": 8,
+        "Step": 4
+      },
+      "S1B": {
+        "Gate": 8,
+        "Cab": 14,
+        "sign": 6,
+        "Door": 8,
+        "Step": 4
+      },
+      "T2B": {
+        "Gate": 8,
+        "Cab": 14,
+        "sign": 6,
+        "Door": 8,
+        "Step": 4
+      },
+      "S2B": {
+        "Gate": 8,
+        "Cab": 14,
+        "sign": 6,
+        "Door": 8,
+        "Step": 4
+      }
+    },
+    "movable_groups": 142,
+    "car_links": 160,
+    "escalators": 16,
+    "shafts": 8,
+    "clearance": {
+      "lanes": 16,
+      "tracks": 4,
+      "segments": 200,
+      "tested_mesh_segments": 5083,
+      "triangle_tests": 32955450,
+      "overlaps": {},
+      "source": "29ab33f2430b26675bcabf4a556db17ebb947bbb7270ade1ff281577e9a9268d",
+      "walk": "7f7f2ca41ecacf774b46bd000f5328e87b49835728b5c92d2a6c4ccc895f2e02"
+    },
+    "matrix": {
+      "ENTRY_CHECK": {
+        "journeys": 6142,
+        "failed": 0
+      },
+      "RETURN_CHECK": {
+        "belts": 44,
+        "journeys": 2072,
+        "failed": 0
+      },
+      "MATRIX_RAIL": {
+        "local": 861422,
+        "direct": 764750,
+        "between": 95172,
+        "detours": 0
+      },
+      "MATRIX_DONE": {
+        "goals": 1312,
+        "origins": 1312,
+        "ok": 1721344,
+        "failed": 0,
+        "traversed": 46523,
+        "legs": 8030279,
+        "lines": 58078882,
+        "metres": 1547185392
+      }
+    },
+    "journeys": [
+      {
+        "id": 1,
+        "foot": 240.41,
+        "rail": 1865.25,
+        "stairs": 2,
+        "trains": 1,
+        "faults": 0
+      },
+      {
+        "id": 2,
+        "foot": 303.48,
+        "rail": 1847.86,
+        "stairs": 2,
+        "trains": 1,
+        "faults": 0
+      },
+      {
+        "id": 3,
+        "foot": 347.0,
+        "rail": 1865.25,
+        "stairs": 2,
+        "trains": 1,
+        "faults": 0
+      },
+      {
+        "id": 4,
+        "foot": 273.0,
+        "rail": 1847.86,
+        "stairs": 2,
+        "trains": 1,
+        "faults": 0
+      },
+      {
+        "id": 5,
+        "foot": 45.91,
+        "rail": 1865.25,
+        "stairs": 2,
+        "trains": 1,
+        "faults": 0
+      },
+      {
+        "id": 6,
+        "foot": 60.44,
+        "rail": 1847.86,
+        "stairs": 2,
+        "trains": 1,
+        "faults": 0
+      },
+      {
+        "id": 7,
+        "foot": 62.06,
+        "rail": 1865.25,
+        "stairs": 2,
+        "trains": 1,
+        "faults": 0
+      },
+      {
+        "id": 8,
+        "foot": 41.47,
+        "rail": 1847.86,
+        "stairs": 2,
+        "trains": 1,
+        "faults": 0
+      }
+    ],
+    "geometry": "3254765f6881cd448c1baa57df99bae0e368ad7dd336a376739bbe36cfb0185f",
+    "cameras": 161,
+    "placements": 121447
+  },
+  "boarding": {
+    "proof": {
+      "paths": 143,
+      "stands": 103,
+      "types": 7,
+      "length_m": 11604.499042926916,
+      "direct_segment_detours": [
+        [
+          "18",
+          [
+            [
+              -311.555,
+              1248.8075
+            ],
+            [
+              -316.893,
+              1250.4795
+            ]
+          ]
+        ],
+        [
+          "H115",
+          [
+            [
+              -312.8073,
+              -144.756
+            ],
+            [
+              -318.1453,
+              -143.03
+            ]
+          ]
+        ],
+        [
+          "H133",
+          [
+            [
+              -295.8499,
+              -775.1305
+            ],
+            [
+              -290.5119,
+              -776.8025
+            ]
+          ]
+        ],
+        [
+          "H134",
+          [
+            [
+              -294.792,
+              -678.8758
+            ],
+            [
+              -290.1126,
+              -681.9405
+            ]
+          ]
+        ],
+        [
+          "H140",
+          [
+            [
+              54.295,
+              -437.6176
+            ],
+            [
+              57.1167,
+              -432.2796
+            ]
+          ]
+        ],
+        [
+          "G134",
+          [
+            [
+              -294.792,
+              -678.8758
+            ],
+            [
+              -290.1126,
+              -681.9405
+            ]
+          ]
+        ],
+        [
+          "G140",
+          [
+            [
+              56.545,
+              -437.546
+            ],
+            [
+              57.1167,
+              -432.2796
+            ]
+          ]
+        ],
+        [
+          "H173",
+          [
+            [
+              591.3948,
+              -338.9726
+            ],
+            [
+              595.0487,
+              -344.0262
+            ]
+          ]
+        ],
+        [
+          "H189",
+          [
+            [
+              570.243,
+              -254.638
+            ],
+            [
+              565.3115,
+              -250.5552
+            ]
+          ]
+        ],
+        [
+          "G189",
+          [
+            [
+              570.243,
+              -253.7216
+            ],
+            [
+              565.3115,
+              -250.5552
+            ]
+          ]
+        ]
+      ],
+      "folds": [],
+      "highest_riser": 0.1661363636363637,
+      "max_grade": 0.18020200238183687,
+      "inventory": {
+        "aircraft": 103,
+        "seats": 26361,
+        "guests": 2207
+      },
+      "by_type": {
+        "C919": {
+          "name": "COMAC C919",
+          "rows": 27,
+          "seats": 158,
+          "aisles": 1
+        },
+        "B738": {
+          "name": "Boeing 737-800",
+          "rows": 29,
+          "seats": 170,
+          "aisles": 1
+        },
+        "A359": {
+          "name": "Airbus A350-900",
+          "rows": 47,
+          "seats": 411,
+          "aisles": 2
+        },
+        "B789": {
+          "name": "Boeing 787-9",
+          "rows": 42,
+          "seats": 366,
+          "aisles": 2
+        },
+        "A20N": {
+          "name": "Airbus A320neo",
+          "rows": 28,
+          "seats": 164,
+          "aisles": 1
+        },
+        "A333": {
+          "name": "Airbus A330-300",
+          "rows": 46,
+          "seats": 360,
+          "aisles": 2
+        },
+        "A21N": {
+          "name": "Airbus A321neo",
+          "rows": 31,
+          "seats": 182,
+          "aisles": 1
+        }
+      },
+      "readers": 142,
+      "routes_by_terminal": {
+        "T1": 20,
+        "T2": 46,
+        "S1": 40,
+        "S2": 37
+      },
+      "access": {
+        "total": {
+          "available": 21653,
+          "obstructed": 2295,
+          "seated": 2207,
+          "reserved": 206
+        },
+        "cabins": {
+          "01": {
+            "available": 128,
+            "obstructed": 18,
+            "seated": 10,
+            "reserved": 2
+          },
+          "03": {
+            "available": 148,
+            "obstructed": 13,
+            "seated": 7,
+            "reserved": 2
+          },
+          "04": {
+            "available": 137,
+            "obstructed": 13,
+            "seated": 6,
+            "reserved": 2
+          },
+          "06": {
+            "available": 323,
+            "obstructed": 41,
+            "seated": 45,
+            "reserved": 2
+          },
+          "07": {
+            "available": 299,
+            "obstructed": 33,
+            "seated": 32,
+            "reserved": 2
+          },
+          "08": {
+            "available": 131,
+            "obstructed": 17,
+            "seated": 8,
+            "reserved": 2
+          },
+          "10": {
+            "available": 354,
+            "obstructed": 28,
+            "seated": 27,
+            "reserved": 2
+          },
+          "101": {
+            "available": 127,
+            "obstructed": 19,
+            "seated": 10,
+            "reserved": 2
+          },
+          "105": {
+            "available": 123,
+            "obstructed": 21,
+            "seated": 12,
+            "reserved": 2
+          },
+          "107": {
+            "available": 123,
+            "obstructed": 20,
+            "seated": 13,
+            "reserved": 2
+          },
+          "108": {
+            "available": 121,
+            "obstructed": 22,
+            "seated": 13,
+            "reserved": 2
+          },
+          "11": {
+            "available": 134,
+            "obstructed": 15,
+            "seated": 7,
+            "reserved": 2
+          },
+          "111": {
+            "available": 133,
+            "obstructed": 15,
+            "seated": 8,
+            "reserved": 2
+          },
+          "112": {
+            "available": 127,
+            "obstructed": 17,
+            "seated": 12,
+            "reserved": 2
+          },
+          "113": {
+            "available": 335,
+            "obstructed": 32,
+            "seated": 42,
+            "reserved": 2
+          },
+          "114": {
+            "available": 345,
+            "obstructed": 26,
+            "seated": 38,
+            "reserved": 2
+          },
+          "115": {
+            "available": 132,
+            "obstructed": 15,
+            "seated": 9,
+            "reserved": 2
+          },
+          "117": {
+            "available": 348,
+            "obstructed": 25,
+            "seated": 36,
+            "reserved": 2
+          },
+          "118": {
+            "available": 295,
+            "obstructed": 30,
+            "seated": 39,
+            "reserved": 2
+          },
+          "119": {
+            "available": 135,
+            "obstructed": 13,
+            "seated": 8,
+            "reserved": 2
+          },
+          "12": {
+            "available": 353,
+            "obstructed": 23,
+            "seated": 33,
+            "reserved": 2
+          },
+          "121": {
+            "available": 322,
+            "obstructed": 46,
+            "seated": 41,
+            "reserved": 2
+          },
+          "122": {
+            "available": 316,
+            "obstructed": 20,
+            "seated": 28,
+            "reserved": 2
+          },
+          "125": {
+            "available": 126,
+            "obstructed": 19,
+            "seated": 11,
+            "reserved": 2
+          },
+          "128": {
+            "available": 132,
+            "obstructed": 16,
+            "seated": 8,
+            "reserved": 2
+          },
+          "129": {
+            "available": 115,
+            "obstructed": 24,
+            "seated": 17,
+            "reserved": 2
+          },
+          "130": {
+            "available": 135,
+            "obstructed": 15,
+            "seated": 6,
+            "reserved": 2
+          },
+          "131": {
+            "available": 355,
+            "obstructed": 24,
+            "seated": 30,
+            "reserved": 2
+          },
+          "132": {
+            "available": 333,
+            "obstructed": 35,
+            "seated": 41,
+            "reserved": 2
+          },
+          "133": {
+            "available": 295,
+            "obstructed": 32,
+            "seated": 37,
+            "reserved": 2
+          },
+          "134": {
+            "available": 116,
+            "obstructed": 22,
+            "seated": 18,
+            "reserved": 2
+          },
+          "138": {
+            "available": 331,
+            "obstructed": 40,
+            "seated": 38,
+            "reserved": 2
+          },
+          "139": {
+            "available": 129,
+            "obstructed": 17,
+            "seated": 10,
+            "reserved": 2
+          },
+          "14": {
+            "available": 307,
+            "obstructed": 23,
+            "seated": 34,
+            "reserved": 2
+          },
+          "140": {
+            "available": 314,
+            "obstructed": 45,
+            "seated": 50,
+            "reserved": 2
+          },
+          "143": {
+            "available": 114,
+            "obstructed": 25,
+            "seated": 17,
+            "reserved": 2
+          },
+          "144": {
+            "available": 124,
+            "obstructed": 25,
+            "seated": 13,
+            "reserved": 2
+          },
+          "146": {
+            "available": 131,
+            "obstructed": 20,
+            "seated": 11,
+            "reserved": 2
+          },
+          "148": {
+            "available": 302,
+            "obstructed": 18,
+            "seated": 38,
+            "reserved": 2
+          },
+          "150": {
+            "available": 299,
+            "obstructed": 20,
+            "seated": 39,
+            "reserved": 2
+          },
+          "151": {
+            "available": 131,
+            "obstructed": 24,
+            "seated": 13,
+            "reserved": 2
+          },
+          "152": {
+            "available": 309,
+            "obstructed": 25,
+            "seated": 30,
+            "reserved": 2
+          },
+          "154": {
+            "available": 310,
+            "obstructed": 16,
+            "seated": 32,
+            "reserved": 2
+          },
+          "156": {
+            "available": 300,
+            "obstructed": 24,
+            "seated": 34,
+            "reserved": 2
+          },
+          "158": {
+            "available": 131,
+            "obstructed": 18,
+            "seated": 13,
+            "reserved": 2
+          },
+          "159": {
+            "available": 148,
+            "obstructed": 21,
+            "seated": 11,
+            "reserved": 2
+          },
+          "16": {
+            "available": 337,
+            "obstructed": 35,
+            "seated": 37,
+            "reserved": 2
+          },
+          "161": {
+            "available": 129,
+            "obstructed": 20,
+            "seated": 13,
+            "reserved": 2
+          },
+          "162": {
+            "available": 130,
+            "obstructed": 24,
+            "seated": 14,
+            "reserved": 2
+          },
+          "163": {
+            "available": 147,
+            "obstructed": 20,
+            "seated": 13,
+            "reserved": 2
+          },
+          "166": {
+            "available": 304,
+            "obstructed": 26,
+            "seated": 34,
+            "reserved": 2
+          },
+          "167": {
+            "available": 320,
+            "obstructed": 10,
+            "seated": 28,
+            "reserved": 2
+          },
+          "169": {
+            "available": 315,
+            "obstructed": 12,
+            "seated": 31,
+            "reserved": 2
+          },
+          "17": {
+            "available": 135,
+            "obstructed": 15,
+            "seated": 6,
+            "reserved": 2
+          },
+          "171": {
+            "available": 138,
+            "obstructed": 18,
+            "seated": 12,
+            "reserved": 2
+          },
+          "173": {
+            "available": 145,
+            "obstructed": 22,
+            "seated": 13,
+            "reserved": 2
+          },
+          "174": {
+            "available": 308,
+            "obstructed": 28,
+            "seated": 28,
+            "reserved": 2
+          },
+          "175": {
+            "available": 310,
+            "obstructed": 14,
+            "seated": 34,
+            "reserved": 2
+          },
+          "177": {
+            "available": 153,
+            "obstructed": 18,
+            "seated": 9,
+            "reserved": 2
+          },
+          "179": {
+            "available": 113,
+            "obstructed": 31,
+            "seated": 18,
+            "reserved": 2
+          },
+          "18": {
+            "available": 352,
+            "obstructed": 26,
+            "seated": 31,
+            "reserved": 2
+          },
+          "181": {
+            "available": 140,
+            "obstructed": 25,
+            "seated": 15,
+            "reserved": 2
+          },
+          "182": {
+            "available": 137,
+            "obstructed": 27,
+            "seated": 16,
+            "reserved": 2
+          },
+          "183": {
+            "available": 140,
+            "obstructed": 15,
+            "seated": 7,
+            "reserved": 2
+          },
+          "184": {
+            "available": 133,
+            "obstructed": 16,
+            "seated": 13,
+            "reserved": 2
+          },
+          "185": {
+            "available": 128,
+            "obstructed": 22,
+            "seated": 12,
+            "reserved": 2
+          },
+          "186": {
+            "available": 150,
+            "obstructed": 19,
+            "seated": 11,
+            "reserved": 2
+          },
+          "189": {
+            "available": 308,
+            "obstructed": 26,
+            "seated": 30,
+            "reserved": 2
+          },
+          "19": {
+            "available": 360,
+            "obstructed": 20,
+            "seated": 29,
+            "reserved": 2
+          },
+          "21": {
+            "available": 123,
+            "obstructed": 22,
+            "seated": 11,
+            "reserved": 2
+          },
+          "22": {
+            "available": 297,
+            "obstructed": 31,
+            "seated": 36,
+            "reserved": 2
+          },
+          "23": {
+            "available": 334,
+            "obstructed": 30,
+            "seated": 45,
+            "reserved": 2
+          },
+          "24": {
+            "available": 128,
+            "obstructed": 17,
+            "seated": 11,
+            "reserved": 2
+          },
+          "27": {
+            "available": 122,
+            "obstructed": 22,
+            "seated": 12,
+            "reserved": 2
+          },
+          "29": {
+            "available": 122,
+            "obstructed": 20,
+            "seated": 14,
+            "reserved": 2
+          },
+          "51": {
+            "available": 132,
+            "obstructed": 19,
+            "seated": 11,
+            "reserved": 2
+          },
+          "54": {
+            "available": 145,
+            "obstructed": 21,
+            "seated": 14,
+            "reserved": 2
+          },
+          "55": {
+            "available": 139,
+            "obstructed": 26,
+            "seated": 15,
+            "reserved": 2
+          },
+          "56": {
+            "available": 137,
+            "obstructed": 27,
+            "seated": 16,
+            "reserved": 2
+          },
+          "57": {
+            "available": 310,
+            "obstructed": 26,
+            "seated": 28,
+            "reserved": 2
+          },
+          "59": {
+            "available": 301,
+            "obstructed": 27,
+            "seated": 36,
+            "reserved": 2
+          },
+          "60": {
+            "available": 137,
+            "obstructed": 14,
+            "seated": 11,
+            "reserved": 2
+          },
+          "61": {
+            "available": 312,
+            "obstructed": 11,
+            "seated": 35,
+            "reserved": 2
+          },
+          "62": {
+            "available": 138,
+            "obstructed": 19,
+            "seated": 11,
+            "reserved": 2
+          },
+          "64": {
+            "available": 157,
+            "obstructed": 14,
+            "seated": 9,
+            "reserved": 2
+          },
+          "65": {
+            "available": 308,
+            "obstructed": 15,
+            "seated": 35,
+            "reserved": 2
+          },
+          "71": {
+            "available": 296,
+            "obstructed": 28,
+            "seated": 40,
+            "reserved": 2
+          },
+          "73": {
+            "available": 315,
+            "obstructed": 13,
+            "seated": 30,
+            "reserved": 2
+          },
+          "75": {
+            "available": 141,
+            "obstructed": 23,
+            "seated": 16,
+            "reserved": 2
+          },
+          "77": {
+            "available": 124,
+            "obstructed": 28,
+            "seated": 16,
+            "reserved": 2
+          },
+          "79": {
+            "available": 311,
+            "obstructed": 22,
+            "seated": 31,
+            "reserved": 2
+          },
+          "80": {
+            "available": 132,
+            "obstructed": 19,
+            "seated": 11,
+            "reserved": 2
+          },
+          "83": {
+            "available": 142,
+            "obstructed": 15,
+            "seated": 11,
+            "reserved": 2
+          },
+          "84": {
+            "available": 154,
+            "obstructed": 15,
+            "seated": 11,
+            "reserved": 2
+          },
+          "85": {
+            "available": 293,
+            "obstructed": 32,
+            "seated": 39,
+            "reserved": 2
+          },
+          "87": {
+            "available": 292,
+            "obstructed": 21,
+            "seated": 45,
+            "reserved": 2
+          },
+          "88": {
+            "available": 139,
+            "obstructed": 18,
+            "seated": 11,
+            "reserved": 2
+          },
+          "89": {
+            "available": 306,
+            "obstructed": 30,
+            "seated": 28,
+            "reserved": 2
+          },
+          "91": {
+            "available": 303,
+            "obstructed": 31,
+            "seated": 30,
+            "reserved": 2
+          },
+          "94": {
+            "available": 150,
+            "obstructed": 18,
+            "seated": 12,
+            "reserved": 2
+          },
+          "95": {
+            "available": 135,
+            "obstructed": 22,
+            "seated": 11,
+            "reserved": 2
+          },
+          "97": {
+            "available": 149,
+            "obstructed": 12,
+            "seated": 7,
+            "reserved": 2
+          },
+          "98": {
+            "available": 121,
+            "obstructed": 28,
+            "seated": 19,
+            "reserved": 2
+          }
+        }
+      }
+    },
+    "clearance": {
+      "paths": 143,
+      "stands": 103,
+      "segments": 2197,
+      "counts": {
+        "mesh_segments": 38982,
+        "box_candidates": 39423374
+      },
+      "overlaps": {},
+      "sha256": "082771ec1e65da3f417932ad96271dc865dfd0a4a046e7db33beea16119f4210"
+    },
+    "transfers": [
+      {
+        "gate": "H105",
+        "walk_m": 607.92,
+        "rail_m": 1865.19,
+        "stairs": 2,
+        "trains": 1,
+        "steps": 3299
+      },
+      {
+        "gate": "H183",
+        "walk_m": 747.07,
+        "rail_m": 1847.8,
+        "stairs": 2,
+        "trains": 1,
+        "steps": 3702
+      },
+      {
+        "gate": "G119",
+        "walk_m": 452.65,
+        "rail_m": 1865.19,
+        "stairs": 2,
+        "trains": 1,
+        "steps": 3090
+      },
+      {
+        "gate": "G171",
+        "walk_m": 455.38,
+        "rail_m": 1847.8,
+        "stairs": 2,
+        "trains": 1,
+        "steps": 3094
+      }
+    ],
+    "keyboard": [
+      "shift-f10-at-gate",
+      "e-reader",
+      "reader-open",
+      "c-seat-chart",
+      "manual-w",
+      "space-jump",
+      "t-resume",
+      "seat-arrival",
+      "v-flight",
+      "v-seat-recovery",
+      "seat-keys",
+      "chart-pages",
+      "walk-selected-seat",
+      "e-stand",
+      "manual-row",
+      "q-change-seat",
+      "x-return",
+      "x-terminal",
+      "f10-next-automatic",
+      "search-all-flights",
+      "search-by-flight",
+      "search-by-aircraft",
+      "return-before-guide",
+      "resume-terminal-guide",
+      "dual-reader-q",
+      "dual-reader-branch",
+      "dual-reader-6a",
+      "m-map",
+      "v-aisle",
+      "r-gate"
+    ],
+    "sha256": "082771ec1e65da3f417932ad96271dc865dfd0a4a046e7db33beea16119f4210",
+    "samples": 224890,
+    "video": {
+      "frames": 1567,
+      "fps": 30,
+      "seconds": 52.233,
+      "width": 1920,
+      "height": 1080,
+      "source": "1C680311E92531762DA691B8970A24E596DCF2CBC5CF2CBF352A899F281D24EC",
+      "name": "从登机口到靠窗座位.mp4",
+      "sha256": "5C49DCFBE5F28F374925C91EAEC11644AEF1A4CFB0821CF0259E38ECBB72144D",
+      "bytes": 64762043,
+      "chapters": [
+        {
+          "frame": 0,
+          "seconds": 0.0,
+          "label": "T1 · 10 号登机口检票"
+        },
+        {
+          "frame": 270,
+          "seconds": 9.0,
+          "label": "连廊 · 跟随旅客下行"
+        },
+        {
+          "frame": 460,
+          "seconds": 15.333,
+          "label": "玻璃廊桥 · 走向 A350"
+        },
+        {
+          "frame": 734,
+          "seconds": 24.467,
+          "label": "进入前舱 · 乘务员迎宾"
+        },
+        {
+          "frame": 858,
+          "seconds": 28.6,
+          "label": "客舱 · 沿过道寻找第 6 排"
+        },
+        {
+          "frame": 1090,
+          "seconds": 36.333,
+          "label": "6A · 左侧舷窗"
+        },
+        {
+          "frame": 1170,
+          "seconds": 39.0,
+          "label": "选座 · 从 6A 换到 6K"
+        },
+        {
+          "frame": 1470,
+          "seconds": 49.0,
+          "label": "6K · 右侧机坪"
+        }
+      ],
+      "stream_sha256": "2598bf06c691416a2535dae44c21a2fd367f1174bcf737554af9d714c734bb55",
+      "greeting": {
+        "samples": 157,
+        "sample_stride": 10,
+        "peak_frame": 780,
+        "peak_seconds": 26.0,
+        "nod_weight": 0.94,
+        "turn": -0.248,
+        "phase_start": {
+          "0": 0,
+          "1": 50,
+          "2": 1090,
+          "3": 1170,
+          "4": 1250,
+          "5": 1470
+        },
+        "connections": {}
+      }
+    },
+    "through": {
+      "frames": 4101,
+      "fps": 30,
+      "seconds": 136.7,
+      "width": 1920,
+      "height": 1080,
+      "source": "1C680311E92531762DA691B8970A24E596DCF2CBC5CF2CBF352A899F281D24EC",
+      "name": "T1经捷运到S1登机.mp4",
+      "sha256": "93A92FE908FB1169D726108AF6D0FF924796D64DF15AA5791B9F0ECA56E4B23A",
+      "bytes": 265279872,
+      "chapters": [
+        {
+          "frame": 0,
+          "seconds": 0.0,
+          "label": "T1 · 从 7 号门进入出发大厅"
+        },
+        {
+          "frame": 450,
+          "seconds": 15.0,
+          "label": "国内捷运 · 下行扶梯"
+        },
+        {
+          "frame": 843,
+          "seconds": 28.1,
+          "label": "B1 · T1 西线站厅"
+        },
+        {
+          "frame": 930,
+          "seconds": 31.0,
+          "label": "上车 · 开往 S1 卫星厅"
+        },
+        {
+          "frame": 1540,
+          "seconds": 51.333,
+          "label": "抵达 S1 · 出站"
+        },
+        {
+          "frame": 1610,
+          "seconds": 53.667,
+          "label": "上行扶梯 · 前往 H 区"
+        },
+        {
+          "frame": 1935,
+          "seconds": 64.5,
+          "label": "S1 二层 · 走向 H105"
+        },
+        {
+          "frame": 2672,
+          "seconds": 89.067,
+          "label": "H105 登机口 · 检票"
+        },
+        {
+          "frame": 2900,
+          "seconds": 96.667,
+          "label": "玻璃连廊 · 跟随旅客前行"
+        },
+        {
+          "frame": 3460,
+          "seconds": 115.333,
+          "label": "登机廊桥 · 走向 C919"
+        },
+        {
+          "frame": 3664,
+          "seconds": 122.133,
+          "label": "进入前舱 · 乘务员迎宾"
+        },
+        {
+          "frame": 3788,
+          "seconds": 126.267,
+          "label": "客舱 · 沿过道寻找第 6 排"
+        },
+        {
+          "frame": 4000,
+          "seconds": 133.333,
+          "label": "6A · 左侧舷窗"
+        }
+      ],
+      "stream_sha256": "ad447677edf15f633d7f67fce97206e19df2c4b34ad9057ff447d1df9bb7f55f",
+      "greeting": {
+        "samples": 411,
+        "sample_stride": 10,
+        "peak_frame": 3710,
+        "peak_seconds": 123.667,
+        "nod_weight": 1.0,
+        "turn": -0.249,
+        "phase_start": {
+          "-1": 0,
+          "1": 2680,
+          "2": 4000
+        },
+        "connections": {
+          "T1_B1": 843,
+          "S1_B1": 1540,
+          "S1_H": 1935,
+          "H105": 2672
+        }
+      }
+    },
+    "sound": {
+      "edition": "WalkMetro",
+      "source": "PVG_WalkMetro_Source.zip",
+      "sha256": "803b49fbe41ab2f8018072adc37713f78b83c3bb4075578d90f4c1b15afb339e",
+      "files": {
+        "S_bell.wav": "65040e53ad5cb0e63197ec908edd1960756d21cf46f0db13989ec2dc3bcda720",
+        "S_crowd.wav": "7557a4995733ba55b4d74921251b499f4e64b3b49dd4b6bb548d65bce47f7703",
+        "S_pa_bags.wav": "8c68bc1a22ab1f68c4383c428169398e6891cb14813d54b774b87eee4bd8ffcf",
+        "S_pa_gate.wav": "70ad556dc9d7fe5da99d73a15ec5d20f860457b220c09ca819a187979de1a7fd",
+        "S_pa_hall.wav": "858bbcd5a4b66bd075b28a77bb016aca90ea08b0c7a034ac136095323bf75a40",
+        "S_pa_path.wav": "b301a6571c5fddb449c1ac9aefefdf0a8ba1f365a5146d2b4ac64dcaf27496cc",
+        "S_pa_rail.wav": "48f574bc49b76134bef1146c2a490ff8f2f803b35fc98bdaf8692f9a44614e77",
+        "S_pa_welcome.wav": "d2ad8be8c58efe14bf6fd73d87ab9a000bea88fc469f1054ca42b4336ff975e0",
+        "S_rollers.wav": "9bdd761d431a37c1da0a828f097ad55f1c7a49e6423b76750bb79b53feca079a",
+        "S_step_rubber.wav": "82f9ef3cad8c72a4ce07d8868f3920a259b3e4609e755f3d5da2472504acb34c",
+        "S_step_rubber2.wav": "c1833c909eb73bcac14cc30ddb2d14d936d280a4371d2d78943a77676e431cc0",
+        "S_step_rubber3.wav": "250079d111228817a5b0a4f5fec3150b8e313b1cff0527f1ad23a9a38a11b194",
+        "S_step_stone.wav": "9721d5d4b7ed9c0a77b571ebf3007687747df5ecdc1589b7486b3e30d9e5a813",
+        "S_step_stone2.wav": "cf6f042138c7143819785e63dcf1b4f4c792302b816af5258ec6701a53f135a6",
+        "S_step_stone3.wav": "9e193bf9ab89ca68b113a42831e0016ed66fc65efb12164fe15d9bdff4319d64",
+        "S_train.wav": "c0ef061c76ef02385637eb6c523b9b5c8f00c076c83856cde02aaee2132cc96e",
+        "S_ventilation.wav": "52e30edf5c03e6d12c5a84bbd9dd82d86f1686543f356b91d457f4eac5fb4d6d"
+      }
+    },
+    "people": {
+      "Interior": {
+        "variants": {
+          "WalkPeople": 70,
+          "WalkPace": 15
+        },
+        "instances": 9437
+      },
+      "Cabins": {
+        "variants": {
+          "WalkPeople": 21
+        },
+        "instances": 2353
+      },
+      "Flightline": {
+        "variants": {
+          "WalkPeople": 3
+        },
+        "instances": 128
+      }
+    },
+    "passed": [
+      {
+        "gate": "1",
+        "type": "COMAC C919",
+        "metres": 194.01,
+        "vertical": 17.41
+      },
+      {
+        "gate": "3",
+        "type": "Boeing 737-800",
+        "metres": 193.68,
+        "vertical": 18.73
+      },
+      {
+        "gate": "4",
+        "type": "COMAC C919",
+        "metres": 188.07,
+        "vertical": 17.41
+      },
+      {
+        "gate": "6",
+        "type": "Airbus A350-900",
+        "metres": 227.81,
+        "vertical": 14.41
+      },
+      {
+        "gate": "7",
+        "type": "Boeing 787-9",
+        "metres": 216.71,
+        "vertical": 14.67
+      },
+      {
+        "gate": "8",
+        "type": "COMAC C919",
+        "metres": 177.01,
+        "vertical": 17.41
+      },
+      {
+        "gate": "10",
+        "type": "Airbus A350-900",
+        "metres": 225.27,
+        "vertical": 14.41
+      },
+      {
+        "gate": "11",
+        "type": "COMAC C919",
+        "metres": 174.37,
+        "vertical": 17.41
+      },
+      {
+        "gate": "12",
+        "type": "Airbus A350-900",
+        "metres": 222.43,
+        "vertical": 14.41
+      },
+      {
+        "gate": "14",
+        "type": "Boeing 787-9",
+        "metres": 214.96,
+        "vertical": 14.67
+      },
+      {
+        "gate": "16",
+        "type": "Airbus A350-900",
+        "metres": 222.61,
+        "vertical": 14.41
+      },
+      {
+        "gate": "17",
+        "type": "COMAC C919",
+        "metres": 174.92,
+        "vertical": 17.41
+      },
+      {
+        "gate": "18",
+        "type": "Airbus A350-900",
+        "metres": 223.47,
+        "vertical": 14.41
+      },
+      {
+        "gate": "19",
+        "type": "Airbus A350-900",
+        "metres": 223.12,
+        "vertical": 14.41
+      },
+      {
+        "gate": "21",
+        "type": "COMAC C919",
+        "metres": 173.19,
+        "vertical": 17.41
+      },
+      {
+        "gate": "22",
+        "type": "Boeing 787-9",
+        "metres": 211.74,
+        "vertical": 14.67
+      },
+      {
+        "gate": "23",
+        "type": "Airbus A350-900",
+        "metres": 222.28,
+        "vertical": 14.41
+      },
+      {
+        "gate": "24",
+        "type": "COMAC C919",
+        "metres": 171.8,
+        "vertical": 17.41
+      },
+      {
+        "gate": "27",
+        "type": "COMAC C919",
+        "metres": 253.75,
+        "vertical": 17.41
+      },
+      {
+        "gate": "29",
+        "type": "COMAC C919",
+        "metres": 264.22,
+        "vertical": 17.41
+      },
+      {
+        "gate": "D59",
+        "type": "Boeing 787-9",
+        "metres": 248.34,
+        "vertical": 16.47
+      },
+      {
+        "gate": "D60",
+        "type": "Airbus A320neo",
+        "metres": 185.48,
+        "vertical": 19.15
+      },
+      {
+        "gate": "D61",
+        "type": "Airbus A330-300",
+        "metres": 256.38,
+        "vertical": 16.27
+      },
+      {
+        "gate": "D62",
+        "type": "Boeing 737-800",
+        "metres": 193.69,
+        "vertical": 20.53
+      },
+      {
+        "gate": "D64",
+        "type": "Airbus A321neo",
+        "metres": 206.21,
+        "vertical": 19.01
+      },
+      {
+        "gate": "D65",
+        "type": "Airbus A330-300",
+        "metres": 248.75,
+        "vertical": 16.27
+      },
+      {
+        "gate": "D71",
+        "type": "Boeing 787-9",
+        "metres": 244.89,
+        "vertical": 16.47
+      },
+      {
+        "gate": "D73",
+        "type": "Airbus A330-300",
+        "metres": 252.97,
+        "vertical": 16.27
+      },
+      {
+        "gate": "D75",
+        "type": "Airbus A321neo",
+        "metres": 225.34,
+        "vertical": 19.01
+      },
+      {
+        "gate": "D77",
+        "type": "Boeing 737-800",
+        "metres": 214.5,
+        "vertical": 20.53
+      },
+      {
+        "gate": "D79",
+        "type": "Boeing 787-9",
+        "metres": 245.93,
+        "vertical": 16.47
+      },
+      {
+        "gate": "D80",
+        "type": "Airbus A320neo",
+        "metres": 208.98,
+        "vertical": 19.15
+      },
+      {
+        "gate": "D83",
+        "type": "Boeing 737-800",
+        "metres": 207.37,
+        "vertical": 20.53
+      },
+      {
+        "gate": "D84",
+        "type": "Airbus A321neo",
+        "metres": 208.43,
+        "vertical": 19.01
+      },
+      {
+        "gate": "D85",
+        "type": "Boeing 787-9",
+        "metres": 247.04,
+        "vertical": 16.47
+      },
+      {
+        "gate": "D87",
+        "type": "Airbus A330-300",
+        "metres": 255.89,
+        "vertical": 16.27
+      },
+      {
+        "gate": "D88",
+        "type": "Boeing 737-800",
+        "metres": 191.39,
+        "vertical": 20.53
+      },
+      {
+        "gate": "D89",
+        "type": "Boeing 787-9",
+        "metres": 230.89,
+        "vertical": 16.47
+      },
+      {
+        "gate": "C51",
+        "type": "Airbus A320neo",
+        "metres": 173.97,
+        "vertical": 4.97
+      },
+      {
+        "gate": "C54",
+        "type": "Airbus A321neo",
+        "metres": 180.96,
+        "vertical": 4.83
+      },
+      {
+        "gate": "C55",
+        "type": "Airbus A321neo",
+        "metres": 226.33,
+        "vertical": 4.83
+      },
+      {
+        "gate": "C56",
+        "type": "Airbus A321neo",
+        "metres": 185.38,
+        "vertical": 4.83
+      },
+      {
+        "gate": "C57",
+        "type": "Boeing 787-9",
+        "metres": 227.15,
+        "vertical": 2.29
+      },
+      {
+        "gate": "C59",
+        "type": "Boeing 787-9",
+        "metres": 248.33,
+        "vertical": 2.29
+      },
+      {
+        "gate": "C60",
+        "type": "Airbus A320neo",
+        "metres": 185.48,
+        "vertical": 4.97
+      },
+      {
+        "gate": "C61",
+        "type": "Airbus A330-300",
+        "metres": 256.38,
+        "vertical": 2.09
+      },
+      {
+        "gate": "C62",
+        "type": "Boeing 737-800",
+        "metres": 193.69,
+        "vertical": 6.35
+      },
+      {
+        "gate": "C64",
+        "type": "Airbus A321neo",
+        "metres": 206.21,
+        "vertical": 4.83
+      },
+      {
+        "gate": "C65",
+        "type": "Airbus A330-300",
+        "metres": 248.75,
+        "vertical": 2.09
+      },
+      {
+        "gate": "C71",
+        "type": "Boeing 787-9",
+        "metres": 244.89,
+        "vertical": 2.29
+      },
+      {
+        "gate": "C73",
+        "type": "Airbus A330-300",
+        "metres": 252.97,
+        "vertical": 2.09
+      },
+      {
+        "gate": "C75",
+        "type": "Airbus A321neo",
+        "metres": 225.34,
+        "vertical": 4.83
+      },
+      {
+        "gate": "C77",
+        "type": "Boeing 737-800",
+        "metres": 214.5,
+        "vertical": 6.35
+      },
+      {
+        "gate": "C79",
+        "type": "Boeing 787-9",
+        "metres": 245.93,
+        "vertical": 2.29
+      },
+      {
+        "gate": "C80",
+        "type": "Airbus A320neo",
+        "metres": 208.98,
+        "vertical": 4.97
+      },
+      {
+        "gate": "C83",
+        "type": "Boeing 737-800",
+        "metres": 207.37,
+        "vertical": 6.35
+      },
+      {
+        "gate": "C84",
+        "type": "Airbus A321neo",
+        "metres": 208.43,
+        "vertical": 4.83
+      },
+      {
+        "gate": "C85",
+        "type": "Boeing 787-9",
+        "metres": 247.04,
+        "vertical": 2.29
+      },
+      {
+        "gate": "C87",
+        "type": "Airbus A330-300",
+        "metres": 255.89,
+        "vertical": 2.09
+      },
+      {
+        "gate": "C88",
+        "type": "Boeing 737-800",
+        "metres": 191.39,
+        "vertical": 6.35
+      },
+      {
+        "gate": "C89",
+        "type": "Boeing 787-9",
+        "metres": 231.08,
+        "vertical": 2.29
+      },
+      {
+        "gate": "C91",
+        "type": "Boeing 787-9",
+        "metres": 220.42,
+        "vertical": 2.29
+      },
+      {
+        "gate": "C94",
+        "type": "Airbus A321neo",
+        "metres": 209.11,
+        "vertical": 4.83
+      },
+      {
+        "gate": "C95",
+        "type": "Boeing 737-800",
+        "metres": 245.81,
+        "vertical": 6.35
+      },
+      {
+        "gate": "C97",
+        "type": "Boeing 737-800",
+        "metres": 230.44,
+        "vertical": 6.35
+      },
+      {
+        "gate": "C98",
+        "type": "Boeing 737-800",
+        "metres": 202.57,
+        "vertical": 6.35
+      },
+      {
+        "gate": "H125",
+        "type": "COMAC C919",
+        "metres": 189.01,
+        "vertical": 15.21
+      },
+      {
+        "gate": "H128",
+        "type": "COMAC C919",
+        "metres": 212.0,
+        "vertical": 15.21
+      },
+      {
+        "gate": "H129",
+        "type": "COMAC C919",
+        "metres": 222.92,
+        "vertical": 15.21
+      },
+      {
+        "gate": "H130",
+        "type": "COMAC C919",
+        "metres": 254.01,
+        "vertical": 15.21
+      },
+      {
+        "gate": "H131",
+        "type": "Airbus A350-900",
+        "metres": 263.7,
+        "vertical": 12.21
+      },
+      {
+        "gate": "H132",
+        "type": "Airbus A350-900",
+        "metres": 234.08,
+        "vertical": 12.21
+      },
+      {
+        "gate": "H111",
+        "type": "COMAC C919",
+        "metres": 222.97,
+        "vertical": 15.21
+      },
+      {
+        "gate": "H112",
+        "type": "COMAC C919",
+        "metres": 214.42,
+        "vertical": 15.21
+      },
+      {
+        "gate": "H113",
+        "type": "Airbus A350-900",
+        "metres": 235.8,
+        "vertical": 12.21
+      },
+      {
+        "gate": "H101",
+        "type": "COMAC C919",
+        "metres": 199.51,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H105",
+        "type": "COMAC C919",
+        "metres": 244.06,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H107",
+        "type": "COMAC C919",
+        "metres": 257.57,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H108",
+        "type": "COMAC C919",
+        "metres": 283.14,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H114",
+        "type": "Airbus A350-900",
+        "metres": 237.98,
+        "vertical": 4.01
+      },
+      {
+        "gate": "H115",
+        "type": "COMAC C919",
+        "metres": 188.36,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H117",
+        "type": "Airbus A350-900",
+        "metres": 239.8,
+        "vertical": 4.01
+      },
+      {
+        "gate": "H118",
+        "type": "Boeing 787-9",
+        "metres": 231.83,
+        "vertical": 4.27
+      },
+      {
+        "gate": "H119",
+        "type": "COMAC C919",
+        "metres": 219.71,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H121",
+        "type": "Airbus A350-900",
+        "metres": 251.92,
+        "vertical": 4.01
+      },
+      {
+        "gate": "H122",
+        "type": "Boeing 787-9",
+        "metres": 260.33,
+        "vertical": 4.27
+      },
+      {
+        "gate": "H133",
+        "type": "Boeing 787-9",
+        "metres": 226.06,
+        "vertical": 4.27
+      },
+      {
+        "gate": "H134",
+        "type": "COMAC C919",
+        "metres": 186.94,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H138",
+        "type": "Airbus A350-900",
+        "metres": 220.92,
+        "vertical": 4.01
+      },
+      {
+        "gate": "H139",
+        "type": "COMAC C919",
+        "metres": 185.79,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H140",
+        "type": "Airbus A350-900",
+        "metres": 224.66,
+        "vertical": 4.01
+      },
+      {
+        "gate": "H143",
+        "type": "COMAC C919",
+        "metres": 245.16,
+        "vertical": 7.01
+      },
+      {
+        "gate": "H144",
+        "type": "Airbus A320neo",
+        "metres": 232.93,
+        "vertical": 6.95
+      },
+      {
+        "gate": "H146",
+        "type": "Airbus A320neo",
+        "metres": 225.35,
+        "vertical": 6.95
+      },
+      {
+        "gate": "G101",
+        "type": "COMAC C919",
+        "metres": 199.51,
+        "vertical": 19.01
+      },
+      {
+        "gate": "G115",
+        "type": "COMAC C919",
+        "metres": 184.19,
+        "vertical": 19.01
+      },
+      {
+        "gate": "G117",
+        "type": "Airbus A350-900",
+        "metres": 235.75,
+        "vertical": 16.01
+      },
+      {
+        "gate": "G118",
+        "type": "Boeing 787-9",
+        "metres": 231.83,
+        "vertical": 16.27
+      },
+      {
+        "gate": "G119",
+        "type": "COMAC C919",
+        "metres": 216.8,
+        "vertical": 19.01
+      },
+      {
+        "gate": "G121",
+        "type": "Airbus A350-900",
+        "metres": 248.39,
+        "vertical": 16.01
+      },
+      {
+        "gate": "G122",
+        "type": "Boeing 787-9",
+        "metres": 255.53,
+        "vertical": 16.27
+      },
+      {
+        "gate": "G133",
+        "type": "Boeing 787-9",
+        "metres": 219.22,
+        "vertical": 16.27
+      },
+      {
+        "gate": "G134",
+        "type": "COMAC C919",
+        "metres": 187.8,
+        "vertical": 19.01
+      },
+      {
+        "gate": "G138",
+        "type": "Airbus A350-900",
+        "metres": 220.92,
+        "vertical": 16.01
+      },
+      {
+        "gate": "G139",
+        "type": "COMAC C919",
+        "metres": 185.79,
+        "vertical": 19.01
+      },
+      {
+        "gate": "G140",
+        "type": "Airbus A350-900",
+        "metres": 223.13,
+        "vertical": 16.01
+      },
+      {
+        "gate": "H156",
+        "type": "Airbus A330-300",
+        "metres": 304.11,
+        "vertical": 12.27
+      },
+      {
+        "gate": "H158",
+        "type": "Airbus A320neo",
+        "metres": 304.91,
+        "vertical": 15.15
+      },
+      {
+        "gate": "H159",
+        "type": "Airbus A321neo",
+        "metres": 283.15,
+        "vertical": 15.01
+      },
+      {
+        "gate": "H161",
+        "type": "Airbus A320neo",
+        "metres": 296.11,
+        "vertical": 15.15
+      },
+      {
+        "gate": "H162",
+        "type": "Boeing 737-800",
+        "metres": 295.7,
+        "vertical": 16.53
+      },
+      {
+        "gate": "H163",
+        "type": "Airbus A321neo",
+        "metres": 255.65,
+        "vertical": 15.01
+      },
+      {
+        "gate": "H179",
+        "type": "Airbus A320neo",
+        "metres": 238.54,
+        "vertical": 15.15
+      },
+      {
+        "gate": "H181",
+        "type": "Airbus A321neo",
+        "metres": 419.8,
+        "vertical": 15.01
+      },
+      {
+        "gate": "H182",
+        "type": "Airbus A321neo",
+        "metres": 451.08,
+        "vertical": 15.01
+      },
+      {
+        "gate": "H148",
+        "type": "Airbus A330-300",
+        "metres": 224.13,
+        "vertical": 4.07
+      },
+      {
+        "gate": "H150",
+        "type": "Airbus A330-300",
+        "metres": 248.02,
+        "vertical": 4.07
+      },
+      {
+        "gate": "H151",
+        "type": "Boeing 737-800",
+        "metres": 193.66,
+        "vertical": 8.33
+      },
+      {
+        "gate": "H152",
+        "type": "Boeing 787-9",
+        "metres": 228.68,
+        "vertical": 4.27
+      },
+      {
+        "gate": "H154",
+        "type": "Airbus A330-300",
+        "metres": 239.28,
+        "vertical": 4.07
+      },
+      {
+        "gate": "H166",
+        "type": "Boeing 787-9",
+        "metres": 259.75,
+        "vertical": 4.27
+      },
+      {
+        "gate": "H167",
+        "type": "Airbus A330-300",
+        "metres": 257.53,
+        "vertical": 4.07
+      },
+      {
+        "gate": "H169",
+        "type": "Airbus A330-300",
+        "metres": 267.25,
+        "vertical": 4.07
+      },
+      {
+        "gate": "H171",
+        "type": "Boeing 737-800",
+        "metres": 251.71,
+        "vertical": 8.33
+      },
+      {
+        "gate": "H173",
+        "type": "Airbus A321neo",
+        "metres": 297.72,
+        "vertical": 6.81
+      },
+      {
+        "gate": "H174",
+        "type": "Boeing 787-9",
+        "metres": 248.56,
+        "vertical": 4.27
+      },
+      {
+        "gate": "H175",
+        "type": "Airbus A330-300",
+        "metres": 283.68,
+        "vertical": 4.07
+      },
+      {
+        "gate": "H177",
+        "type": "Airbus A321neo",
+        "metres": 245.23,
+        "vertical": 6.81
+      },
+      {
+        "gate": "H183",
+        "type": "Airbus A320neo",
+        "metres": 238.71,
+        "vertical": 6.95
+      },
+      {
+        "gate": "H184",
+        "type": "Airbus A320neo",
+        "metres": 231.8,
+        "vertical": 6.95
+      },
+      {
+        "gate": "H185",
+        "type": "Airbus A320neo",
+        "metres": 241.64,
+        "vertical": 6.95
+      },
+      {
+        "gate": "H186",
+        "type": "Airbus A321neo",
+        "metres": 253.92,
+        "vertical": 6.81
+      },
+      {
+        "gate": "H189",
+        "type": "Boeing 787-9",
+        "metres": 233.68,
+        "vertical": 4.27
+      },
+      {
+        "gate": "G148",
+        "type": "Airbus A330-300",
+        "metres": 214.54,
+        "vertical": 16.07
+      },
+      {
+        "gate": "G150",
+        "type": "Airbus A330-300",
+        "metres": 248.02,
+        "vertical": 16.07
+      },
+      {
+        "gate": "G151",
+        "type": "Boeing 737-800",
+        "metres": 189.75,
+        "vertical": 20.33
+      },
+      {
+        "gate": "G152",
+        "type": "Boeing 787-9",
+        "metres": 228.68,
+        "vertical": 16.27
+      },
+      {
+        "gate": "G154",
+        "type": "Airbus A330-300",
+        "metres": 237.61,
+        "vertical": 16.07
+      },
+      {
+        "gate": "G167",
+        "type": "Airbus A330-300",
+        "metres": 257.53,
+        "vertical": 16.07
+      },
+      {
+        "gate": "G169",
+        "type": "Airbus A330-300",
+        "metres": 267.25,
+        "vertical": 16.07
+      },
+      {
+        "gate": "G171",
+        "type": "Boeing 737-800",
+        "metres": 251.71,
+        "vertical": 20.33
+      },
+      {
+        "gate": "G174",
+        "type": "Boeing 787-9",
+        "metres": 244.86,
+        "vertical": 16.27
+      },
+      {
+        "gate": "G189",
+        "type": "Boeing 787-9",
+        "metres": 232.89,
+        "vertical": 16.27
+      }
+    ]
+  }
+}

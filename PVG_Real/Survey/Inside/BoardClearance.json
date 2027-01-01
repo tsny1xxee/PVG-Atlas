@@ -1,0 +1,11 @@
+{
+  "paths": 143,
+  "stands": 103,
+  "segments": 2197,
+  "counts": {
+    "mesh_segments": 38982,
+    "box_candidates": 39423374
+  },
+  "overlaps": {},
+  "sha256": "082771ec1e65da3f417932ad96271dc865dfd0a4a046e7db33beea16119f4210"
+}

@@ -1,0 +1,79 @@
+{
+  "archives": [
+    {
+      "zip": "PVG_WalkBoard_Win64.zip",
+      "size": 1352306197,
+      "unpacked": 1728444137,
+      "entries": 152,
+      "sha256": "0b8917f8536e4a9250910d9fbf7c9d8055a13678c0ccbd2501bc58c6542a1756",
+      "testzip": "ok",
+      "verified_after_unpack": 151
+    },
+    {
+      "zip": "PVG_WalkBoard_Source.zip",
+      "size": 1938441147,
+      "unpacked": 3527372543,
+      "entries": 5506,
+      "sha256": "e59bbf49392290ba0046b0bac050b22c5bac6c110e4f85027f991e3ee37eeb2c",
+      "testzip": "ok",
+      "verified_after_unpack": 5505
+    }
+  ],
+  "win64_ground": 63,
+  "reference_samples": 399150,
+  "doors": 24,
+  "verified_build_files": 7,
+  "source_collision_sha256": "9d4e7e4860c09f4d170749f93e8ceff24280da138262047429058925c222cc6a",
+  "metro_journeys": 8,
+  "escalator_directions": 16,
+  "train_links": 160,
+  "win64_metro": 60,
+  "unchanged_sound_files": 17,
+  "boarding": 143,
+  "end_to_end": [
+    "H105",
+    "H183",
+    "G119",
+    "G171"
+  ],
+  "keyboard": 30,
+  "source_boarding_sha256": "082771ec1e65da3f417932ad96271dc865dfd0a4a046e7db33beea16119f4210",
+  "video_sha256": "5c49dcfbe5f28f374925c91eaec11644aef1a4cfb0821cf0259e38ecbb72144d",
+  "through_sha256": "93a92fe908fb1169d726108af6d0ff924796d64df15aa5791b9f0eca56e4b23a",
+  "ue_reopened": {
+    "mesh_total": 2436,
+    "placements": 121447,
+    "triangles": 15997715,
+    "instances": 119342,
+    "lods": {
+      "3": 35,
+      "1": 2272,
+      "4": 129
+    },
+    "digest": "3254765f6881cd448c1baa57df99bae0e368ad7dd336a376739bbe36cfb0185f",
+    "pass": true
+  },
+  "blender_reopened": {
+    "mesh_total": 2436,
+    "placements": 121447,
+    "triangles": 15997717,
+    "camera_total": 161,
+    "vertices": 27133481,
+    "digest": "3254765f6881cd448c1baa57df99bae0e368ad7dd336a376739bbe36cfb0185f",
+    "pass": true
+  },
+  "editable_meshes": 2436,
+  "shared_documents": 4,
+  "offline_guide_widths": [
+    1440,
+    920,
+    390
+  ],
+  "announcement_tests": {
+    "Start": "pa_welcome",
+    "belt28": "pa_bags",
+    "Wuzhou": "pa_path",
+    "S2_G171": "pa_gate",
+    "Porcelain": ""
+  }
+}

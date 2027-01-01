@@ -1,0 +1,3 @@
+# Preserve the bytes matched by the release checksums, including scripts and data.
+* -text
+*.png binary

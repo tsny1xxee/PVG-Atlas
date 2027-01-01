@@ -1,0 +1,33 @@
+# Unreal and Blender local files
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/Build/
+**/.vs/
+**/.idea/
+**/__pycache__/
+*.pyc
+*.pdb
+*.log
+*.blend[0-9]*
+*.sln
+.env*
+# The full asset bundle is published alongside each release.
+*.zip
+*.mp4
+*.uasset
+*.umap
+*.blend
+*.pvg
+*.pbf
+*.tif
+*.wav
+*.glb
+*.bin
+PVG_Real/BuildTools/packages/
+PVG_Real/BuildTools/lib/
+PVG_Real/Model/BeforeShafts/
+PVG_Real/Renders/
+PVG_Real/WalkBoard/
+PVG_Real/画面/

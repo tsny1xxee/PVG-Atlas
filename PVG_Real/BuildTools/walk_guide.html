@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>浦东国际机场 · 旅客捷运与全场漫游</title>
+<style>
+:root{color-scheme:light;--deep:#092337;--ink:#102f41;--sea:#08635e;--teal:#a3f1d7;--line:#d3dfdf;--paper:#f3f6f5;--yellow:#ffd777;--mute:#546e7b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 "Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif}button,a,input,select{font:inherit;color:inherit}a{color:var(--sea);text-decoration:none}a:hover{text-decoration:underline}button,select{cursor:pointer}button{border:0;background:none;padding:0}button:hover,a:hover{filter:brightness(.92)}:focus-visible{outline:3px solid #d88c23;outline-offset:3px}
+header{background:var(--deep);color:white}.wrap{width:min(1320px,92%);margin:auto}
+nav,.mark,.navlinks,.bar,.flex{display:flex;align-items:center;gap:18px}nav{justify-content:space-between;min-height:80px}nav a{color:#d6e6ed}nav small{color:#a8c8d5;font-size:13px}.navlinks{font-size:15px;gap:26px}.mark{gap:12px}.mark strong{font-weight:750;letter-spacing:.045em;font-size:25px}.mark i{font-size:14px;font-weight:700;font-style:normal;padding:1px 10px;background:var(--yellow);border-radius:4px;color:#162d38;letter-spacing:.12em}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(28px,2.4vw,40px);line-height:1.35;letter-spacing:.02em}h2{font-size:clamp(23px,2.2vw,32px);line-height:1.45}h3{font-size:19px}.lead{font-size:14px;letter-spacing:.1em;color:var(--sea);font-weight:700}.mast{padding:30px 0 25px;display:flex;justify-content:space-between;align-items:center;gap:25px}.mast p{color:var(--mute);max-width:550px;font-size:15px}
+.showcase{background:var(--deep);color:#fff;border-radius:14px;overflow:hidden;box-shadow:0 12px 34px #103e4f17}.photo{position:relative;display:block;min-width:0;align-self:center}.photo img{width:100%;aspect-ratio:16/9;object-fit:contain;display:block;background:#102e40}.open{position:absolute;top:16px;right:16px;padding:5px 12px;border-radius:5px;font-size:12px;color:#fff;background:#052535cc}.scene{display:grid;grid-template-columns:minmax(0,2.17fr) minmax(267px,1fr)}
+.copy{display:flex;flex-direction:column;justify-content:center;gap:16px;position:relative;padding:clamp(20px,3vw,44px)}.copy .lead{color:var(--teal);font-size:13px}.copy p{color:#c1d7e1;line-height:1.9}.tag{font-family:Consolas,monospace}.sequence{border-top:1px solid #ffffff30;padding:9px 14px;display:flex;align-items:center;gap:3px}.sequence .turn{font-size:24px;width:34px;line-height:32px;color:var(--teal);flex:none}.dots{display:flex;overflow:auto;scrollbar-width:thin;scrollbar-color:#42606f #102e40;gap:4px;flex:1}.dots button{padding:8px 15px;white-space:nowrap;color:#cee0e7;font-size:14px;border-radius:5px;flex:1}.dots [aria-pressed=true]{background:#244d61;color:#fff}.action{display:inline-flex;align-items:center;justify-content:center;gap:9px;color:#123443;background:var(--yellow);border-radius:5px;padding:10px 16px;font-weight:700;font-size:15px;align-self:start}.action.alt{background:var(--sea);color:white}.copy .action{margin-top:8px}
+section{margin-top:42px}.intro{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin:26px 0 42px}.intro article{border-top:2px solid #b3cecb;padding:16px 0 0}.intro p,.meta{font-size:14px;color:var(--mute);margin-top:7px}.no{margin-right:10px;color:var(--sea);font-size:15px;font-family:Consolas,monospace}kbd{display:inline-block;font:600 .92em/1.75 Consolas,"Microsoft YaHei",monospace;border:1px solid #cad6d8;border-bottom-width:2px;background:#fff;color:#144054;border-radius:5px;padding:0 6px;white-space:nowrap}.bar{justify-content:space-between;align-items:end}.total{font-size:14px;font-weight:500;letter-spacing:.02em;color:var(--mute)}
+.filters{display:flex;gap:10px;margin:18px 0 11px}.filters input,.filters select,.reset{min-width:0;height:48px;border:1px solid var(--line);border-radius:6px;background:white;padding:0 14px}input{flex:1}select{min-width:135px}.reset{color:var(--sea)}.preset{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:17px}.preset button{border:1px solid #c5d8d8;border-radius:5px;padding:4px 12px;color:#285260;font-size:14px}.preset button:hover,.reset:hover{background:#e0efed}
+.catalogue{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);background:white;border:1px solid var(--line);border-radius:11px;overflow:hidden}.rows{height:510px;overflow-y:auto;scrollbar-width:thin}.row{width:100%;text-align:left;display:grid;grid-template-columns:99px 1fr 59px;align-items:center;gap:10px;min-height:57px;padding:11px 18px;border-bottom:1px solid #e4ebec}.row:hover{background:#edf5f3}.row[aria-pressed=true]{background:#def2ed;box-shadow:inset 4px 0 var(--sea)}.row:focus-visible{outline-offset:-3px}.row .area{font-size:13px;color:var(--mute)}.row .code{font:600 15px Consolas,monospace;color:var(--sea);text-align:right}.row .name{font-size:15px}.details{padding:22px 24px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:13px}.details h3{margin-top:5px}.details .bar{align-items:center}.details .action{align-self:center;flex:none}.hint{color:var(--mute);font-size:14px}.map{position:relative;flex:1;min-height:244px;border-radius:8px;background:#eaf1f2;overflow:hidden}.map canvas{position:absolute;top:0;left:0;width:100%;height:100%;touch-action:none;cursor:grab}.map canvas:active{cursor:grabbing}.tools{position:absolute;top:12px;right:12px;gap:5px;display:flex}.tools button{background:white;font-weight:600;min-width:34px;min-height:34px;border-radius:5px;padding:3px 10px;box-shadow:0 1px 7px #0b363b14;font-size:14px}.badge{position:absolute;bottom:10px;left:11px;color:var(--ink);padding:4px 9px;border-radius:4px;background:#ffffffdf;pointer-events:none;font-size:12px}.empty{padding:50px 20px;text-align:center;color:var(--mute)}
+.instructions{margin:36px 0 24px;display:grid;grid-template-columns:1fr 1fr;gap:16px 42px;font-size:15px}.instructions p{padding:13px 0;border-top:1px solid var(--line)}.instructions b{display:inline-block;color:var(--sea);min-width:92px}.rules{font-size:14px;color:var(--mute);padding:20px 0 34px;line-height:1.9;border-top:1px solid #b3cecb}.rules a{margin-right:18px}
+@media(max-width:920px){.wrap{width:94%}.copy{gap:11px}.copy p{font-size:14px}.scene{grid-template-columns:1.6fr 1fr}.row{grid-template-columns:82px 1fr 49px;padding:10px 12px;gap:5px}.details{padding:16px}.details h3{font-size:16px}.details .bar{gap:9px}.action{font-size:14px;padding:9px 11px}.mast{flex-direction:column;align-items:start;gap:10px}.mast p{max-width:none}}
+@media(max-width:740px){.navlinks{gap:14px;font-size:14px}nav small,.navlinks a:last-child{display:none}nav{min-height:63px}.wrap{width:92%}.mast{padding:22px 0}.scene,.catalogue,.intro,.instructions{grid-template-columns:1fr}.copy{padding:19px 22px}.copy h2{font-size:23px}.copy .action{margin:0}.intro{gap:18px}.intro article{padding-top:10px}.filters{flex-wrap:wrap}.filters input{flex-basis:100%}.filters select{flex:1;width:33%;padding:0 6px}.rows{height:260px}.details{border-top:1px solid var(--line);border-left:none}.total{font-size:12px}.instructions{gap:0}.bar{gap:8px}.mark strong{font-size:20px}.mark i{font-size:12px}.sequence{padding:7px}.row .name{font-size:14px}.row .area{font-size:12px}.map{min-height:260px}.row{grid-template-columns:75px 1fr 52px}.details .lead{letter-spacing:0}.open{top:9px;right:9px}.preset{gap:6px}}
+.tours{display:flex;align-items:stretch;gap:4px;margin:0 0 12px;border-bottom:1px solid var(--line)}.tours button{padding:10px 18px;color:var(--mute);font-size:15px;font-weight:700;border-bottom:3px solid transparent}.tours span{font-size:12px;margin-left:9px;font-weight:500;letter-spacing:.35px}.tours button[aria-pressed=true]{color:var(--sea);border-color:var(--sea)}.tours button:hover{background:#e8f0ef}.tours button:nth-child(2)[aria-pressed=true]{color:#835417;border-color:#bd8734}.dots button[hidden]{display:none}
+@media(max-width:740px){.tours{gap:0;margin:0 0 10px}.tours button{font-size:14px;padding:8px 4px;flex:1}.tours span{display:block;font-size:11px;margin:2px 0 0}.mast{padding-bottom:12px}.copy h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><div class="mark"><i>PVG</i><strong>浦东国际机场</strong><small>旅客漫游</small></div><div class="navlinks"><a href="#catalogue">查地点</a><a href="#keys">按键</a><a href="空间依据.md">空间依据 ↗</a></div></nav></header>
+<main class="wrap">
+<div class="mast"><div><div class="lead">PVG ATLAS　 /　实机场景</div><h1>从 T1 乘捷运到 S1</h1></div><p>解压后打开 <b>PVGAtlas.exe</b>，从 T1 三层 7 号门出发。按 <b>F4</b> 走到扶梯，乘西线前往 S1。按 <b>F5</b> 体验 T2 至 S2 东线。两条线都有国内和国际及地区路线。</p></div>
+<div id="tours" class="tours" role="group" aria-label="选择漫游路线"></div>
+<div class="showcase">
+<div class="scene"><a id="photo" class="photo" target="_blank" rel="noopener"><img id="hero" alt=""><span class="open">看原图　↗</span></a><div class="copy">
+<div id="pos" class="lead"></div><h2 id="title"></h2><p id="blurb"></p><button class="action" id="jump">查看位置　↓</button>
+</div></div>
+<div class="sequence"><button class="turn" id="prev" aria-label="上一景">‹</button><div id="dots" class="dots"></div><button class="turn" id="next" aria-label="下一景">›</button></div>
+</div>
+<div class="intro">
+<article><h3><span class="no">01</span>自己走下扶梯</h3><p>按 <kbd>Shift</kbd> + <kbd>F4</kbd> 直接到 T1 扶梯口。按 <kbd>T</kbd> 接管，面向绿灯往前走。在 B1 走近开启的车门，按 <kbd>E</kbd> 上车。</p></article>
+<article><h3><span class="no">02</span>找回程路线</h3><p>在 S1 按 <kbd>F3</kbd> 输入 <b>S1T1</b>，按空格，再按 <kbd>T</kbd> 自动返回。S2 回 T2 输入 <b>S2T2</b>。用 <kbd>WASD</kbd> 接管，<kbd>N</kbd> 结束引导。</p></article>
+<article><h3><span class="no">03</span>飞到屋顶或跑道</h3><p><kbd>V</kbd> 穿墙起飞，再按一次原地下落。<kbd>Shift+B</kbd> 站上跑道。按 <kbd>M</kbd> 打开地图，室内按 <kbd>Z</kbd> 切到全场。按住 <kbd>Shift</kbd> 单击屋顶或机坪落地。</p></article>
+</div>
+<section id="catalogue"><div class="bar"><div><div class="lead">场景索引　 /　按本版模型编制</div><h2>要去哪里</h2></div><div class="total" id="count" aria-live="polite"></div></div>
+<div class="filters"><input id="find" type="search" aria-label="查找地点" placeholder="搜索中文名称、登机口或编号，如 母婴室、G171、BAG28" autocomplete="off"><select id="terminal" aria-label="航站区"><option value="">全部航站区</option></select><select id="facility" aria-label="类别"><option value="">全部类别</option></select><button id="clear" class="reset">重置</button></div>
+<div class="preset" id="suggestions"></div>
+<div class="catalogue">
+<div class="rows" id="results" aria-label="匹配地点"></div>
+<div class="details" id="detail">
+<div class="bar"><div><div id="where" class="lead"></div><h3 id="location"></h3></div><button id="copy" class="action alt" aria-label="复制地点编号"></button></div>
+<div class="map"><canvas id="plan" aria-label="模型楼层示意，拖动平移，滚轮缩放"></canvas><span id="maplabel" class="badge"></span><div class="tools"><button id="minus" aria-label="缩小">−</button><button id="plus" aria-label="放大">＋</button><button id="fit">全层</button><button id="locate">定位</button></div></div>
+<p class="hint" id="codehelp" aria-live="polite"></p>
+</div>
+</div></section>
+<section id="keys"><h2>漫游按键</h2><div class="instructions">
+<p><b>西线</b><kbd>F4</kbd> T1 → S1 国内　<kbd>F6</kbd> 国际及地区</p>
+<p><b>东线</b><kbd>F5</kbd> T2 → S2 国内　<kbd>F7</kbd> 国际及地区</p>
+<p><b>乘车</b>同时按住 <kbd>Shift</kbd> 和路线键从扶梯开始。运行中按住 <kbd>Shift</kbd> 给捷运扶梯和列车加速。</p>
+<p><b>引导</b><kbd>F3</kbd> 搜索后按空格规划，<kbd>T</kbd> 自动步行或接管。搜索后按回车可直接去目的地。</p>
+<p><b>漫游设置</b><kbd>Esc</kbd> 打开，调整时间、操作、画面或声音，再按一次保存并返回。退出游戏需要确认。</p>
+<p><b>行走</b><kbd>WASD</kbd> 移动　<kbd>空格</kbd> 跳跃　<kbd>Shift</kbd> 冲刺　<kbd>Ctrl</kbd> 慢行</p>
+<p><b>自由飞行</b><kbd>V</kbd> 原地起飞或落地　<kbd>E</kbd> 上升　<kbd>Q</kbd> 下降　滚轮调速。默认可以穿墙。</p>
+<p><b>室外</b><kbd>Shift+B</kbd> 直达五条跑道　下落时按住 <kbd>Q</kbd> 加快下降。三层出发门可步行进出。</p>
+<p><b>看地图</b><kbd>M</kbd> 打开　<kbd>Tab</kbd> 切到观景点　<kbd>Z</kbd> 切换范围。全场图左键前往，Shift 单击落地，右键测距。</p>
+<p><b>观景点</b>室内 51 个，室外 64 个。单击前往，或使用方向键选择后按回车。<kbd>Home</kbd> 回全景。</p>
+<p><b>旅客地点</b><kbd>G</kbd> 地点或外景目录　<kbd>F3</kbd> 搜索　<kbd>H</kbd> 帮助</p>
+<p><b>交互</b><kbd>E</kbd> 乘梯、搭车、坐下或起身　<kbd>R</kbd> 回起点</p>
+<p><b>换地点</b><kbd>1</kbd> <kbd>2</kbd> 出发厅　<kbd>3</kbd> <kbd>4</kbd> 中庭　<kbd>5</kbd> <kbd>6</kbd> 到达厅</p>
+<p><b>特色地点</b><kbd>7</kbd> 五洲中路　<kbd>8</kbd> 长须鲸展　<kbd>9</kbd> 捷运站</p>
+<p><b>声音</b><kbd>J</kbd> 总开关　<kbd>P</kbd> 旅客广播开关</p>
+<p><b>画面</b><kbd>F</kbd> 画质　<kbd>F9</kbd> 截图　<kbd>F11</kbd> 切换全屏</p>
+</div></section>
+<footer class="rules"><p>UE 5.9 旅客场景。楼层示意只用于寻找模型中的地点。开放范围含模拟持票旅客区，非旅客区仅保留封闭界面。模型中的尺寸、设备及通行方式包含推定，航班和广播均为演示，不能用于现场导航。</p><p><a href="使用说明.txt">完整操作说明 ↗</a><a href="空间依据.md">公开资料与建模取舍 ↗</a><a href="核验记录.md">核验记录 ↗</a></p></footer>
+</main>
+<script>
+'use strict';
+const {places,planes,scenes,tours}=/*SCENE_DATA*/;
+const $=id=>document.getElementById(id);
+
+const cn=s=>String(s).normalize('NFKC').toUpperCase().replace(/[\s·/—、－→]/g,'');
+const index=places.map(p=>p.map(cn));
+const rides={T1S1:'APMS1H',T2S2:'APMS2H',T1S1G:'APMS1G',T2S2G:'APMS2G',S1T1:'APMT1',S2T2:'APMT2'};
+const codeIndex=new Map(places.map((p,i)=>[p[0],i]));
+const camera={x:0,y:0,zoom:1}, plan=$('plan'),ctx=plan.getContext('2d');
+let current=0,scene=0,active=-1,shown=[],matched=[],timer=0;
+const city=p=>p[5].split(' ')[0];
+function node(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
+function clip(n,a,b){return Math.max(a,Math.min(b,n))}
+const sections=[],sceneTabs=[],routeTabs=[];
+tours.forEach(([name,sub,items],j)=>{
+ const start=sections.length;
+ const group=node('button',name);group.append(node('span',sub));
+ group.onclick=()=>setScene(start);$('tours').append(group);routeTabs.push(group);
+ items.forEach((k,offset)=>{
+    const i=start+offset;sections.push({j,offset,total:items.length});
+    const b=node('button',k);b.onclick=()=>setScene(i);$('dots').append(b);sceneTabs.push(b);
+ });
+});
+function setScene(i){
+ scene=(i+scenes.length)%scenes.length;
+ const [src,code,title,info,key]=scenes[scene],row=places[codeIndex.get(code)],{j,offset,total}=sections[scene];
+ $('title').textContent=title;$('blurb').textContent=info;
+ $('pos').textContent=String(offset+1).padStart(2,'0')+'  /  '+total+'　　 '+(row?row[5]:key);
+ $('hero').alt=title+' · 运行包画面';$('hero').src='画面/'+src+'.png';$('photo').href=$('hero').src;
+ $('jump').textContent=row?'定位 '+code+'　↓':'查看操作　↓';
+ routeTabs.forEach((v,k)=>v.setAttribute('aria-pressed',k===j));
+ sceneTabs.forEach((v,k)=>{v.hidden=sections[k].j!==j;v.setAttribute('aria-pressed',k===scene)});
+ const t=sceneTabs[scene],list=$('dots'),b=t.getBoundingClientRect(),area=list.getBoundingClientRect();
+ if(b.right>area.right||b.left<area.left)list.scrollLeft+=b.left-area.left+(b.width-area.width)/2;
+}
+$('next').onclick=()=>setScene(scene+1);$('prev').onclick=()=>setScene(scene-1);
+setScene(0);
+function filterOpts(id,opts){
+ for(let s of opts){const op=node('option',s);op.value=s;$(id).append(op)}
+ $(id).onchange=filter;
+}
+filterOpts('terminal',['T1','T2','S1','S2','交通中心']);
+filterOpts('facility',Array.from(new Set(places.map(p=>p[6]))).sort((a,b)=>a.localeCompare(b,'zh-CN')));
+function preset(txt){
+ $('find').value=txt;$('terminal').value='';$('facility').value='';filter();
+}
+for(const sample of ['T1S1','T2S2','APMT1','APMT1B','G171','C77','过夜休息','母婴室','问讯','充电','行李寄存','捷运','咖啡','机场巴士']){
+ const b=node('button',sample);b.onclick=()=>preset(sample);$('suggestions').append(b);
+}
+$('jump').onclick=()=>{
+ const code=scenes[scene][1];
+ if(code)preset(code);
+ $(code?'catalogue':'keys').scrollIntoView({block:'start'});
+};
+$('clear').onclick=()=>{preset('');$('find').focus()};
+$('find').oninput=filter;
+const planeCache=new Map(),walkCache=new Map();
+function accessible(key){
+ if(!walkCache.has(key)){
+    const bytes=Uint8Array.from(atob(planes[key][3]),c=>c.charCodeAt(0));
+    const view=new DataView(bytes.buffer);let p=new Path2D(),off=0;
+    while(off<bytes.length){
+       const n=view.getUint16(off,true);off+=2;
+       for(let i=0;i<n;i++,off+=4){
+          const x=view.getInt16(off,true)/10,y=view.getInt16(off+2,true)/10;
+          if(i===0)p.moveTo(x,y);else p.lineTo(x,y);
+       }
+       p.closePath();
+    }
+    walkCache.set(key,p);
+ }
+ return walkCache.get(key);
+}
+function outline(key){
+ if(!planeCache.has(key)){
+   let shape=new Path2D();
+   for(const path of planes[key][1]){
+     if(path.length<6)continue;
+     shape.moveTo(path[0],path[1]);
+     for(let i=2;i<path.length;i+=2)shape.lineTo(path[i],path[i+1]);
+     shape.closePath();
+   }
+   planeCache.set(key,shape);
+ }
+ return planeCache.get(key);
+}
+function project(x,y){return [plan.clientWidth/2+(x-camera.x)*camera.zoom,plan.clientHeight/2-(y-camera.y)*camera.zoom]}
+function locate(showAll){
+ if(current<0)return;
+ const p=places[current], box=planes[p[2]][2];
+ camera.x=showAll?(box[0]+box[2])*.5:p[3];
+ camera.y=showAll?(box[1]+box[3])*.5:p[4];
+ const wz=Math.max(1,plan.clientWidth-54),hz=Math.max(1,plan.clientHeight-58);
+ camera.zoom=showAll?Math.min(wz/(box[2]-box[0]),hz/(box[3]-box[1])):Math.min(wz/188,hz/125);
+ draw();
+}
+function draw(){
+ const w=plan.clientWidth,h=plan.clientHeight,ratio=Math.min(devicePixelRatio||1,2);
+ if(!w||!h)return;
+ if(plan.width!==Math.round(w*ratio)||plan.height!==Math.round(h*ratio)){plan.width=Math.round(w*ratio);plan.height=Math.round(h*ratio)}
+ ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,w,h);
+ if(current<0)return;
+ const v=places[current],level=v[2];
+ ctx.save();ctx.translate(w*.5,h*.5);ctx.scale(camera.zoom,-camera.zoom);ctx.translate(-camera.x,-camera.y);
+ const path=outline(level);ctx.lineWidth=1.3/camera.zoom;ctx.fillStyle=camera.zoom<.42?'#fdfefd':'#cadae0';ctx.strokeStyle='#85a4ad';
+ ctx.fill(path,'evenodd');ctx.stroke(path);
+ if(camera.zoom>=.42){
+    const walkable=accessible(level);ctx.fillStyle='#fdfefd';ctx.fill(walkable,'evenodd');
+    if(camera.zoom>=1.55){ctx.lineWidth=.55/camera.zoom;ctx.strokeStyle='#98b6bb';ctx.stroke(walkable)}
+ }
+ ctx.restore();
+ ctx.fillStyle='#415e6d';ctx.font='bold 12px sans-serif';ctx.fillText('N',16,21);ctx.fillRect(19,28,2,12);
+ ctx.beginPath();ctx.moveTo(20,23);ctx.lineTo(25,33);ctx.lineTo(20,30);ctx.lineTo(15,33);ctx.fill();
+ const [cx,cy]=project(v[3],v[4]), px=clip(cx,15,w-15),py=clip(cy,20,h-20);
+ shown=[];let candidates=[];
+ for(let i=0;i<places.length;i++){
+   const p=places[i];if(p[2]!==level||i===current)continue;
+   const [x,y]=project(p[3],p[4]);
+   if(x<7||y<6||x>w-6||y>h-6)continue;
+   const isGate=p[6]==='登机口'||p[6]==='值机岛'||p[6]==='行李转盘';
+   ctx.fillStyle=isGate?'#336a87':'#98b9be';ctx.beginPath();ctx.arc(x,y,isGate?3:1.9,0,2*Math.PI);ctx.fill();
+   shown.push([i,x,y]);
+   let score=(isGate?100:p[6]==='特色地标'?92:p[6]===v[6]?85:28)-.04*Math.hypot(x-cx,y-cy);
+   candidates.push([i,x,y,score]);
+ }
+ const labelTaken=[[px-48,py-48,px+48,py+26],[0,0,45,48],[w-208,0,w,51],[0,h-48,224,h]];
+ ctx.font='12px "Microsoft YaHei", sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+ for(const [i,x,y] of candidates.sort((a,b)=>b[3]-a[3])){
+   const p=places[i],name=(['登机口','值机岛','行李转盘'].includes(p[6])?p[7]:p[1].split('·')[0].trim()).slice(0,9);
+   const ww=ctx.measureText(name).width/2+4,bb=[x-ww,y+4,x+ww,y+23];
+   if(labelTaken.length>17||bb[0]<2||bb[2]>w-2||bb[3]>h-8)continue;
+   if(labelTaken.some(r=>bb[0]<r[2]+6&&bb[2]>r[0]-6&&bb[1]<r[3]+5&&bb[3]>r[1]-5))continue;
+   labelTaken.push(bb);
+   ctx.fillStyle='#ffffffd6';ctx.fillRect(x-ww,y+5,2*ww,16);ctx.fillStyle='#3b5d70';ctx.fillText(name,x,y+13);
+ }
+ if(cx>=0&&cx<=w&&cy>=0&&cy<=h){
+   ctx.beginPath();ctx.arc(cx,cy,14,0,Math.PI*2);ctx.fillStyle='#ffbc433e';ctx.fill();
+   ctx.beginPath();ctx.arc(cx,cy,7,0,Math.PI*2);ctx.fillStyle='#ffba35';ctx.fill();ctx.strokeStyle='#163448';ctx.lineWidth=2.6;ctx.stroke();
+   const x=clip(cx,37,w-37),y=cy>53?cy-28:cy+30;
+   ctx.fillStyle='#092c41';ctx.beginPath();ctx.roundRect(x-32,y-12,64,23,5);ctx.fill();
+   ctx.fillStyle='#fff';ctx.font='600 14px Consolas,monospace';ctx.fillText(v[0],x,y);
+ }
+ ctx.textAlign='start';ctx.textBaseline='alphabetic';
+}
+function zoom(f,x=plan.clientWidth/2,y=plan.clientHeight/2){
+ const now=camera.zoom,next=clip(now*f,.075,16);
+ camera.x+=(x-plan.clientWidth/2)*(1/now-1/next);
+ camera.y-=(y-plan.clientHeight/2)*(1/now-1/next);
+ camera.zoom=next;draw();
+}
+$('fit').onclick=()=>locate(true);$('locate').onclick=()=>locate(false);
+$('plus').onclick=()=>zoom(1.6);$('minus').onclick=()=>zoom(1/1.6);
+plan.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY>0?.8:1.25,e.offsetX,e.offsetY)},{passive:false});
+let drag=null;
+plan.onpointerdown=e=>{plan.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,camera.x,camera.y]};
+plan.onpointermove=e=>{if(!drag)return;camera.x=drag[2]-(e.clientX-drag[0])/camera.zoom;camera.y=drag[3]+(e.clientY-drag[1])/camera.zoom;draw()};
+plan.onpointercancel=()=>{drag=null};
+plan.onpointerup=e=>{
+ if(drag&&Math.hypot(drag[0]-e.clientX,drag[1]-e.clientY)<4){
+    let near=10,sel=-1;
+    for(const [j,x,y] of shown){
+       const d=Math.hypot(x-e.offsetX,y-e.offsetY);if(d<near){near=d;sel=j}
+    }
+    if(sel>=0)preset(places[sel][0]);
+ }
+ drag=null;
+};
+function select(i,btn){
+ clearTimeout(timer);
+ if(active!==-1)active.setAttribute('aria-pressed',false);
+ active=btn;current=i;
+ if(btn!==-1)btn.setAttribute('aria-pressed',true);
+ if(current<0){
+   $('where').textContent='没有匹配地点';$('location').textContent='尝试其他名称或清空筛选';
+   $('maplabel').textContent='';$('copy').hidden=true;$('copy').style.visibility='hidden';
+   $('codehelp').textContent='可以输入 C77、问讯或行李寄存。';draw();return;
+ }
+ const p=places[current];$('where').textContent=p[5]+'　 /　'+p[6];$('location').textContent=p[1];
+ $('maplabel').textContent=planes[p[2]][0]+'　·　场景示意';$('copy').hidden=false;$('copy').style.visibility='visible';
+ $('copy').textContent='复制 '+p[0];$('codehelp').textContent='在程序内按 F3 输入 '+p[0]+'，回车直达。在旅客区按空格可改为路线引导，再按 T 自动步行。放大后，白色区域表示模型步行空间。可拖动或点选周边地点。';
+ locate(false);
+}
+$('copy').onclick=async()=>{
+ if(current<0)return;
+ const value=places[current][0];let copied=false;
+ try{await navigator.clipboard.writeText(value);copied=true}
+ catch(e){
+   const box=document.createElement('textarea');box.value=value;box.style.position='fixed';box.style.left='-900px';
+   document.body.append(box);box.select();try{copied=document.execCommand('copy')}catch(e){}box.remove();
+ }
+ if(current<0||places[current][0]!==value)return;
+ $('copy').textContent=copied?'已复制 '+value:value;
+ $('codehelp').textContent=copied?'切到机场程序，按 F3，再按 Ctrl+V 粘贴。回车直达，空格启动引导。':'选中并复制编号 '+value+'，或直接在机场程序内按 F3 输入。';
+ clearTimeout(timer);timer=setTimeout(()=>{$('copy').textContent='复制 '+value},2500);
+};
+function filter(){
+ const query=$('find').value.trim().split(/\s+/).map(cn).map(q=>rides[q]||q).filter(Boolean),where=$('terminal').value,kind=$('facility').value;
+ matched=[];const results=$('results');results.replaceChildren();results.scrollTop=0;
+ const picks=new Map(scenes.map((s,i)=>[s[1],i]));
+ for(let i=0;i<places.length;i++){
+    const p=places[i];if((where&&city(p)!==where)||(kind&&p[6]!==kind))continue;
+    const terms=[index[i][0],index[i][1],index[i][5],index[i][6],index[i][7]];
+    if(query.length&&query.some(q=>!terms.some(v=>v.includes(q))))continue;
+    let order=picks.has(p[0])?picks.get(p[0]):i+scenes.length;
+    if(query.some(q=>q===terms[0]||q===terms[4]))order-=8000;
+    else if(query.some(q=>terms[1].startsWith(q)))order-=3000;
+    matched.push([order,i]);
+ }
+ matched.sort((a,b)=>a[0]-b[0]);
+ const list=document.createDocumentFragment();
+ for(const [,i] of matched){
+    const p=places[i],b=node('button','','row');b.dataset.place=p[0];b.setAttribute('aria-pressed','false');
+    b.append(node('span',p[5],'area'),node('span',p[1],'name'),node('span',p[0],'code'));
+    b.onclick=()=>select(i,b);list.append(b);
+ }
+ $('count').textContent=matched.length.toLocaleString('zh-CN')+' / '+places.length.toLocaleString('zh-CN')+' 个地点';
+ results.append(list);
+ if(!matched.length){results.append(node('div','未找到地点，试试更短的关键词。','empty'));select(-1,-1)}
+ else select(matched[0][1],results.firstElementChild);
+}
+new ResizeObserver(()=>draw()).observe(plan);
+filter();
+</script>
+</body>
+</html>
